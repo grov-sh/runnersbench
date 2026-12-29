@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:39:49.846466+00:00",
+ "generated_at": "2026-12-29T21:48:32.418102+00:00",
  "sample_count": 157,
  "benchmark_versions": [
   6
@@ -2940,14 +2940,14 @@
    ],
    "network": "AS26863 Gameserverkings",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 248.67108738899998,
+    "ci_cost": 0.025,
     "zod_test": 32.82559441400002,
     "posthog_typecheck": 19.737759942999986,
     "posthog_lint": 5.0182265450000045,
     "redis_build": 26.49149243100001,
-    "docker_build": 134.606771579,
-    "docker_cached": null,
+    "docker_build": 126.08439407,
+    "docker_cached": 40.880040455,
     "queue": 10.0,
     "apt_install": 6.146395963000003,
     "cache_restore": 11.83004379272461,
@@ -2963,8 +2963,14 @@
     "download": 595.2674968461948
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     239.527260482,
+     251.29494640700003
+    ],
+    "ci_cost": [
+     0.0241,
+     0.0253
+    ],
     "zod_test": [
      31.429297962999954,
      34.741503585000004
@@ -2982,10 +2988,13 @@
      33.070707450000015
     ],
     "docker_build": [
-     116.104589489,
-     152.05972067899998
+     115.317974397,
+     129.366031668
     ],
-    "docker_cached": null,
+    "docker_cached": [
+     26.887429223000005,
+     41.962722078
+    ],
     "queue": [
      7.0,
      10.0
@@ -7284,24 +7293,6 @@
    "run_id": "52535707908",
    "benchmark": "docker",
    "error": "the cold build couldn't save its layers to the cache: docker buildx build exited 1: failed to build: failed to receive status: rpc error: code = Unavailable desc = error reading from server: EOF"
-  },
-  {
-   "label": "beam-4vcpu-ubuntu-2404",
-   "run_id": "52535707908",
-   "benchmark": "docker",
-   "error": "the cached build didn't reuse the Elixir dependencies layer"
-  },
-  {
-   "label": "beam-4vcpu-ubuntu-2404",
-   "run_id": "52535707908",
-   "benchmark": "docker",
-   "error": "the cached build didn't reuse the Elixir dependencies layer"
-  },
-  {
-   "label": "beam-4vcpu-ubuntu-2404",
-   "run_id": "52535707908",
-   "benchmark": "docker",
-   "error": "the cached build didn't reuse the Elixir dependencies layer"
   },
   {
    "label": "ubicloud-standard-4",
