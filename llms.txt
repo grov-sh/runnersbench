@@ -51,7 +51,6 @@ Compare runners on the same `platform` only. Rank by `ci_job` for speed and `ci_
 | [WarpBuild](https://www.warpbuild.com/) | warp-ubuntu-2404-x64-4x | $0.008 | per minute, rounded up | 310 | $0.0520 | 46.6 | 23.9 | 6.7 | 34.7 | 130 | 34.0 | 8.0 | 5.4 | 2.5 | 3.5 |
 | [Jog](https://usejog.com/) | jog-4vcpu | $0.0024 | per second | 332 | $0.0133 | 36.7 | 24.5 | 5.9 | 26.7 | 198 | 45.8 | 6.0 | 2.7 | 2.9 | 15.8 |
 | [Ubicloud](https://www.ubicloud.com/) | ubicloud-standard-4 | $0.004 | per minute, rounded up | 345 | $0.0280 | 43.5 | 31.8 | 8.3 | 37.9 | 154 | 50.0 | 13.0 | 10.7 | 13.4 | 10.2 |
-| [Beam](https://www.beam.cloud/) | beam-4vcpu-ubuntu-2404 | $0.006 | per second | 360 | $0.0362 | 32.8 | 19.7 | 5.0 | 26.5 | 150 | 123 | 10.0 | 6.1 | 11.8 | 4.4 |
 | [Archil](https://archil.com/) | archil-ubuntu-24.04-4cpu | $0.009 | per minute, rounded up | 374 | $0.0720* | 37.1 | 23.6 | 5.9 | 36.3 | 135 | 143 | 8.0 | 7.4 | 20.1 | 5.5 |
 | [StarSling](https://starsling.dev/) | starsling-ubuntu-24.04 | $0.008 | per second | 400 | $0.0535 | 31.6 | 23.2 | 5.2 | 22.9 | 160 | 147 | 9.0 | 9.1 | 8.4 | 11.9 |
 | [Monk CI](https://monkci.com/) | monkci-ubuntu-24.04-4 | $0.008 | per minute, rounded up | 423 | $0.0720* | 46.3 | 27.2 | 8.4 | 40.2 | 149 | 156 | 7.0 | 40.3 | 16.2 | 43.9 |
@@ -63,6 +62,7 @@ Compare runners on the same `platform` only. Rank by `ci_job` for speed and `ci_
 | [Run Cloud](https://run.cloud/) | runcloud-standard-4 | $0.00138888 | per second | 727 | $0.0169 | 57.3 | 42.6 | 10.4 | 46.5 | 295 | 291 | 14.0 | 9.0 | 18.4 | 17.2 |
 | [RunJob](https://runjob.eu/) | puzl-ubuntu-24.04 | – | per second | 738 | – | 50.6 | 29.6 | 5.8 | 27.6 | 298 | 325 | 12.0 | 23.8 | 32.6 | 7.7 |
 | [Runloft](https://runloft.dev/) | runloft-ubuntu-24.04-4cpu | $0.006 | per second | 760 | $0.0762 | 115 | 81.4 | 15.7 | 70.3 | 375 | 78.3 | 1,474 | 15.1 | 9.1 | 6.5 |
+| [Beam](https://www.beam.cloud/) | beam-4vcpu-ubuntu-2404 | $0.006 | per second | – | – | 32.8 | 19.7 | 5.0 | 26.5 | 135 | – | 10.0 | 6.1 | 11.8 | 4.4 |
 | [Bitrise](https://bitrise.io/) | bitrise-runner-linux-x64 | $0.0125 | per minute, rounded up | – | – | 48.7 | 31.5 | 8.1 | 40.6 | 161 | – | 29.0 | – | 11.3 | 10.7 |
 | [CircleCI](https://circleci.com/) | circleci-linux-x86-large | $0.012 | per second | – | – | 77.6 | 47.2 | 14.7 | 63.6 | – | – | 4.8 | 14.5 | 3.1 | 3.5 |
 
@@ -125,7 +125,7 @@ Archil, Bitrise, Blacksmith, FlameWill, GitHub, Instabox, Latchkey, Monk CI, Nam
 
 ### Which runners are faster than GitHub's own runners?
 
-On Linux x64, GitHub's ubuntu-24.04 took 633 s. Faster: Coreload (16 GB) 3.2×, RunsOn 3.0×, Luxor 3.0×, Avrea (8 GB) 2.9×, Avrea (16 GB) 2.9×, Jog (Max) 2.8×, Coreload (8 GB) 2.7×, Tuist 2.7×, Groundbox 2.7×, Coreload Lite 2.7×, Namespace 2.7×, Checklane 2.6×, Depot 2.5×, Blacksmith 2.3×, WarpBuild (xfast) 2.2×, boat 2.1×, Buildkite 2.0×, WarpBuild 2.0×, Jog 1.9×, Ubicloud 1.8×, Beam 1.8×, Archil 1.7×, StarSling 1.6×, Monk CI 1.5×, Homemade 1.5×, Celesto 1.4× and Instabox 1.2×. Slower: Latchkey, Run Cloud, RunJob and Runloft. On Linux arm64, GitHub's ubuntu-24.04-arm took 406 s. Faster: Avrea 2.1×, Groundbox 2.0×, RunsOn 1.6×, WarpBuild 1.6×, Depot 1.4× and FlameWill 1.3×. Slower: Blacksmith and Ubicloud. On macOS, GitHub's macos-26 took 166 s. Faster: Groundbox 5.6×, Instabox 5.2×, Tuist 5.1×, Avrea 4.9×, Blacksmith 4.7×, Luxor 4.6×, WarpBuild 4.4×, Depot 4.0× and Bitrise 3.9×. Each figure is how many times faster the runner ran the CI total than GitHub's runner on the same platform.
+On Linux x64, GitHub's ubuntu-24.04 took 633 s. Faster: Coreload (16 GB) 3.2×, RunsOn 3.0×, Luxor 3.0×, Avrea (8 GB) 2.9×, Avrea (16 GB) 2.9×, Jog (Max) 2.8×, Coreload (8 GB) 2.7×, Tuist 2.7×, Groundbox 2.7×, Coreload Lite 2.7×, Namespace 2.7×, Checklane 2.6×, Depot 2.5×, Blacksmith 2.3×, WarpBuild (xfast) 2.2×, boat 2.1×, Buildkite 2.0×, WarpBuild 2.0×, Jog 1.9×, Ubicloud 1.8×, Archil 1.7×, StarSling 1.6×, Monk CI 1.5×, Homemade 1.5×, Celesto 1.4× and Instabox 1.2×. Slower: Latchkey, Run Cloud, RunJob and Runloft. On Linux arm64, GitHub's ubuntu-24.04-arm took 406 s. Faster: Avrea 2.1×, Groundbox 2.0×, RunsOn 1.6×, WarpBuild 1.6×, Depot 1.4× and FlameWill 1.3×. Slower: Blacksmith and Ubicloud. On macOS, GitHub's macos-26 took 166 s. Faster: Groundbox 5.6×, Instabox 5.2×, Tuist 5.1×, Avrea 4.9×, Blacksmith 4.7×, Luxor 4.6×, WarpBuild 4.4×, Depot 4.0× and Bitrise 3.9×. Each figure is how many times faster the runner ran the CI total than GitHub's runner on the same platform.
 
 ### Is GitHub's arm64 runner faster than its x64 runner?
 

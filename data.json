@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:05:52.984129+00:00",
+ "generated_at": "2026-12-29T21:39:49.846466+00:00",
  "sample_count": 157,
  "benchmark_versions": [
   6
@@ -2940,14 +2940,14 @@
    ],
    "network": "AS26863 Gameserverkings",
    "medians": {
-    "ci_job": 360.31566424150003,
-    "ci_cost": 0.036199999999999996,
+    "ci_job": null,
+    "ci_cost": null,
     "zod_test": 32.82559441400002,
     "posthog_typecheck": 19.737759942999986,
     "posthog_lint": 5.0182265450000045,
     "redis_build": 26.49149243100001,
-    "docker_build": 149.94621178,
-    "docker_cached": 123.03735720899999,
+    "docker_build": 134.606771579,
+    "docker_cached": null,
     "queue": 10.0,
     "apt_install": 6.146395963000003,
     "cache_restore": 11.83004379272461,
@@ -2963,14 +2963,8 @@
     "download": 595.2674968461948
    },
    "ranges": {
-    "ci_job": [
-     324.141639889,
-     396.48968859400003
-    ],
-    "ci_cost": [
-     0.0326,
-     0.039799999999999995
-    ],
+    "ci_job": null,
+    "ci_cost": null,
     "zod_test": [
      31.429297962999954,
      34.741503585000004
@@ -2988,13 +2982,10 @@
      33.070707450000015
     ],
     "docker_build": [
-     118.173680809,
-     181.718742751
+     116.104589489,
+     152.05972067899998
     ],
-    "docker_cached": [
-     122.69415948899999,
-     123.38055492900001
-    ],
+    "docker_cached": null,
     "queue": [
      7.0,
      10.0
@@ -7298,7 +7289,19 @@
    "label": "beam-4vcpu-ubuntu-2404",
    "run_id": "52535707908",
    "benchmark": "docker",
-   "error": "the cold build job didn't finish"
+   "error": "the cached build didn't reuse the Elixir dependencies layer"
+  },
+  {
+   "label": "beam-4vcpu-ubuntu-2404",
+   "run_id": "52535707908",
+   "benchmark": "docker",
+   "error": "the cached build didn't reuse the Elixir dependencies layer"
+  },
+  {
+   "label": "beam-4vcpu-ubuntu-2404",
+   "run_id": "52535707908",
+   "benchmark": "docker",
+   "error": "the cached build didn't reuse the Elixir dependencies layer"
   },
   {
    "label": "ubicloud-standard-4",

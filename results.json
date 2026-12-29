@@ -31909,6 +31909,7 @@
       "billing": {
         "increment_seconds": 1
       },
+      "docker_cache": "beam",
       "enabled": true,
       "notes": "beam.cloud. Ubuntu 24.04, 4 vCPU, 16 GiB, 50 GiB disk, a fresh VM per job with Docker and Compose, deleted when the job ends. Billed per second. Its enhanced cache, on by default, keeps Go, npm, pip and Composer downloads between jobs in the same repository.",
       "pricing_source": "https://docs.beam.cloud/v2/vm/github-runners#runner-sizes-and-pricing",
@@ -32207,8 +32208,11 @@
       },
       "docker": {
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
-        "error": "the cold build job didn't finish",
-        "unique_edit": true
+        "cache": "beam",
+        "fetch_seconds": 0.6447215859999993,
+        "build_seconds": 152.05972067899998,
+        "unique_edit": true,
+        "error": "the cached build didn't reuse the Elixir dependencies layer"
       }
     },
     "only": null,
@@ -32222,7 +32226,21 @@
     "timing": {
       "queue_seconds": 10.0,
       "job_seconds": 360.0
-    }
+    },
+    "updates": [
+      {
+        "benchmarks": [
+          "docker"
+        ],
+        "github": {
+          "repository": "lockyer-labs/runnersbench",
+          "run_id": "52618463902",
+          "run_attempt": "1",
+          "sha": "fab284f698cfb4dc2c1d68d498e80656a76875fb"
+        },
+        "started_at": "2026-12-29T21:33:47.515807+00:00"
+      }
+    ]
   },
   {
     "schema_version": 1,
@@ -32236,6 +32254,7 @@
       "billing": {
         "increment_seconds": 1
       },
+      "docker_cache": "beam",
       "enabled": true,
       "notes": "beam.cloud. Ubuntu 24.04, 4 vCPU, 16 GiB, 50 GiB disk, a fresh VM per job with Docker and Compose, deleted when the job ends. Billed per second. Its enhanced cache, on by default, keeps Go, npm, pip and Composer downloads between jobs in the same repository.",
       "pricing_source": "https://docs.beam.cloud/v2/vm/github-runners#runner-sizes-and-pricing",
@@ -32534,15 +32553,11 @@
       },
       "docker": {
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
-        "cache": "gha",
-        "cache_hosts": [
-          "artifactcache.actions.githubusercontent.com",
-          "results-receiver.actions.githubusercontent.com"
-        ],
-        "fetch_seconds": 0.5704152330000021,
-        "build_seconds": 118.173680809,
+        "cache": "beam",
+        "fetch_seconds": 0.6337668689999987,
+        "build_seconds": 134.606771579,
         "unique_edit": true,
-        "cached_seconds": 122.69415948899999
+        "error": "the cached build didn't reuse the Elixir dependencies layer"
       }
     },
     "only": null,
@@ -32556,7 +32571,21 @@
     "timing": {
       "queue_seconds": 7.0,
       "job_seconds": 286.0
-    }
+    },
+    "updates": [
+      {
+        "benchmarks": [
+          "docker"
+        ],
+        "github": {
+          "repository": "lockyer-labs/runnersbench",
+          "run_id": "52618463902",
+          "run_attempt": "1",
+          "sha": "fab284f698cfb4dc2c1d68d498e80656a76875fb"
+        },
+        "started_at": "2026-12-29T21:33:49.010317+00:00"
+      }
+    ]
   },
   {
     "schema_version": 1,
@@ -32570,6 +32599,7 @@
       "billing": {
         "increment_seconds": 1
       },
+      "docker_cache": "beam",
       "enabled": true,
       "notes": "beam.cloud. Ubuntu 24.04, 4 vCPU, 16 GiB, 50 GiB disk, a fresh VM per job with Docker and Compose, deleted when the job ends. Billed per second. Its enhanced cache, on by default, keeps Go, npm, pip and Composer downloads between jobs in the same repository.",
       "pricing_source": "https://docs.beam.cloud/v2/vm/github-runners#runner-sizes-and-pricing",
@@ -32868,15 +32898,11 @@
       },
       "docker": {
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
-        "cache": "gha",
-        "cache_hosts": [
-          "artifactcache.actions.githubusercontent.com",
-          "results-receiver.actions.githubusercontent.com"
-        ],
-        "fetch_seconds": 0.6080344670000031,
-        "build_seconds": 181.718742751,
+        "cache": "beam",
+        "fetch_seconds": 0.6328919719999995,
+        "build_seconds": 116.104589489,
         "unique_edit": true,
-        "cached_seconds": 123.38055492900001
+        "error": "the cached build didn't reuse the Elixir dependencies layer"
       }
     },
     "only": null,
@@ -32890,7 +32916,21 @@
     "timing": {
       "queue_seconds": 10.0,
       "job_seconds": 300.0
-    }
+    },
+    "updates": [
+      {
+        "benchmarks": [
+          "docker"
+        ],
+        "github": {
+          "repository": "lockyer-labs/runnersbench",
+          "run_id": "52618463902",
+          "run_attempt": "1",
+          "sha": "fab284f698cfb4dc2c1d68d498e80656a76875fb"
+        },
+        "started_at": "2026-12-29T21:33:47.815178+00:00"
+      }
+    ]
   },
   {
     "schema_version": 1,
