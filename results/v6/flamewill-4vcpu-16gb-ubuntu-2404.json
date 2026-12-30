@@ -20,1016 +20,12 @@
     },
     "github": {
       "repository": "lockyer-labs/runnersbench",
-      "run_id": "52535707908",
+      "run_id": "52756465299",
       "run_attempt": "1",
-      "sha": "7b495d90bec070d913a518051e159360a7789ce7"
+      "sha": "2ef9f80af59ecd83c018da66e0503783ef67941a"
     },
-    "started_at": "2026-12-29T13:57:49.664728+00:00",
-    "finished_at": "2026-12-29T14:03:13.283373+00:00",
-    "system": {
-      "cpu": {
-        "model": "Neoverse-V2",
-        "vendor": "ARM",
-        "arch": "aarch64",
-        "logical_cpus": 4,
-        "available_cpus": 4,
-        "threads_per_core": "1",
-        "sockets": "1",
-        "max_mhz": null,
-        "l3_cache": "36 MiB (1 instance)",
-        "hypervisor": null,
-        "flags": {
-          "avx2": false,
-          "avx512f": false,
-          "sha_ni": false,
-          "aes": true,
-          "vaes": false,
-          "asimd": true,
-          "sve": true,
-          "sve2": true,
-          "sha2": true
-        },
-        "cgroup_cpu_max": null,
-        "lscpu": {
-          "Architecture": "aarch64",
-          "CPU op-mode(s)": "64-bit",
-          "Byte Order": "Little Endian",
-          "CPU(s)": "4",
-          "On-line CPU(s) list": "0-3",
-          "Vendor ID": "ARM",
-          "Model name": "Neoverse-V2",
-          "Model": "1",
-          "Thread(s) per core": "1",
-          "Core(s) per socket": "4",
-          "Socket(s)": "1",
-          "Stepping": "r0p1",
-          "BogoMIPS": "2000.00",
-          "Flags": "fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 flagm2 frint svei8mm svebf16 i8mm bf16 dgh rng bti",
-          "L1d cache": "256 KiB (4 instances)",
-          "L1i cache": "256 KiB (4 instances)",
-          "L2 cache": "8 MiB (4 instances)",
-          "L3 cache": "36 MiB (1 instance)",
-          "NUMA node(s)": "1",
-          "NUMA node0 CPU(s)": "0-3",
-          "Vulnerability Gather data sampling": "Not affected",
-          "Vulnerability Indirect target selection": "Not affected",
-          "Vulnerability Itlb multihit": "Not affected",
-          "Vulnerability L1tf": "Not affected",
-          "Vulnerability Mds": "Not affected",
-          "Vulnerability Meltdown": "Not affected",
-          "Vulnerability Mmio stale data": "Not affected",
-          "Vulnerability Reg file data sampling": "Not affected",
-          "Vulnerability Retbleed": "Not affected",
-          "Vulnerability Spec rstack overflow": "Not affected",
-          "Vulnerability Spec store bypass": "Mitigation; Speculative Store Bypass disabled via prctl",
-          "Vulnerability Spectre v1": "Mitigation; __user pointer sanitization",
-          "Vulnerability Spectre v2": "Mitigation; CSV2, BHB",
-          "Vulnerability Srbds": "Not affected",
-          "Vulnerability Tsa": "Not affected",
-          "Vulnerability Tsx async abort": "Not affected",
-          "Vulnerability Vmscape": "Not affected"
-        }
-      },
-      "memory": {
-        "total_bytes": 33022337024,
-        "cgroup_max": null
-      },
-      "disk": {
-        "workdir": "/opt/actions-runner/_work/_temp",
-        "total_bytes": 878863015936,
-        "free_bytes": 868721627136,
-        "mount": "/dev/nvme1n1p3[/_work] ext4   rw,noatime",
-        "devices": [
-          {
-            "name": "loop0",
-            "size": "196M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop1",
-            "size": "38.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop2",
-            "size": "148.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop3",
-            "size": "125M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop4",
-            "size": "135M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop5",
-            "size": "106.7M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop6",
-            "size": "144.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop7",
-            "size": "115.9M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop8",
-            "size": "2.6G",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop9",
-            "size": "214.2M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop10",
-            "size": "71.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop11",
-            "size": "245.7M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop12",
-            "size": "195.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop13",
-            "size": "41.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop14",
-            "size": "113.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop15",
-            "size": "96M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop16",
-            "size": "45M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop17",
-            "size": "210.2M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop18",
-            "size": "241.9M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop19",
-            "size": "52.8M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop20",
-            "size": "9.2M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop21",
-            "size": "84.5M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop22",
-            "size": "73.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop23",
-            "size": "178.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop24",
-            "size": "146.6M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop25",
-            "size": "81.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop26",
-            "size": "76.6M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "nvme0n1",
-            "size": "20G",
-            "type": "disk",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "nvme1n1",
-            "size": "872.6G",
-            "type": "disk",
-            "rota": false,
-            "model": null
-          }
-        ]
-      },
-      "os": {
-        "pretty_name": "Ubuntu 24.04.5 LTS",
-        "kernel": "6.8.0-163-generic",
-        "image_os": "ubuntu24",
-        "image_version": "20261218-node24.16.0-bun1.4.2-pw1.61.1"
-      },
-      "virtualization": null,
-      "virtualization_layers": {
-        "vm": null,
-        "container": null
-      },
-      "dmi": {
-        "sys_vendor": "Amazon EC2",
-        "product_name": "i8g.xlarge",
-        "product_version": null,
-        "board_vendor": "Amazon EC2",
-        "bios_vendor": "Amazon EC2",
-        "chassis_vendor": "Amazon EC2"
-      },
-      "network": {
-        "ip": "13.51.205.109",
-        "city": "Stockholm",
-        "region": "Stockholm",
-        "country": "SE",
-        "loc": "59.3294,18.0687",
-        "org": "AS16509 Amazon.com, Inc."
-      },
-      "runner": {
-        "name": "flamewill-b08f30-f89ce128384ff97b",
-        "environment": "self-hosted"
-      },
-      "tools": {
-        "docker": "Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2",
-        "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
-        "python": "3.12.16"
-      },
-      "wall_seconds": 0.27841418000000573
-    },
-    "benchmarks": {
-      "apt_install": {
-        "manager": "apt",
-        "update_seconds": 3.342119848000003,
-        "seconds": 5.594094335999998,
-        "wall_seconds": 5.594098531
-      },
-      "cpu_single": {
-        "threads": 1,
-        "events_per_second": 3336.13,
-        "wall_seconds": 15.006279047999996
-      },
-      "cpu_multi": {
-        "threads": 4,
-        "events_per_second": 13283.77,
-        "wall_seconds": 15.006120891999998,
-        "cpu_accounting": {
-          "wall_seconds": 15.006322022999996,
-          "steal_pct": 0.0,
-          "cpu_per_wall": 3.9946497155081087,
-          "nr_throttled": 0,
-          "throttled_ms": 0.0
-        }
-      },
-      "memory": {
-        "threads": 4,
-        "buffer": "256M",
-        "mib_per_second": 94029.92,
-        "wall_seconds": 11.441315450999994
-      },
-      "disk": {
-        "seq_write": {
-          "mb_per_second": 825.860943,
-          "iops": 786.603635,
-          "p99_latency_us": 26869.76,
-          "direct": true
-        },
-        "seq_read": {
-          "mb_per_second": 1057.863467,
-          "iops": 1007.791689,
-          "p99_latency_us": 15794.176,
-          "direct": true
-        },
-        "rand_read": {
-          "mb_per_second": 614.609974,
-          "iops": 150049.19672,
-          "p99_latency_us": 248.832,
-          "direct": true
-        },
-        "rand_write": {
-          "mb_per_second": 337.9357,
-          "iops": 82501.766549,
-          "p99_latency_us": 460.8,
-          "direct": true
-        },
-        "wall_seconds": 69.20308866500001
-      },
-      "fsync": {
-        "writes_per_second": 39986.40136,
-        "sync_mean_us": 22.387027672,
-        "sync_p99_us": 73.216,
-        "wall_seconds": 10.280428478000005
-      },
-      "download": {
-        "mb_per_second": 430.28093509537166,
-        "bytes": 1000000000,
-        "seconds": 2.3240629980000165,
-        "streams": 4,
-        "requests": 20,
-        "errors": [],
-        "cache_status": {
-          "HIT, HIT": 20
-        },
-        "warmup": {
-          "mb_per_second": 464.32720185486596,
-          "bytes": 1000000000,
-          "requests": 20,
-          "cache_status": {
-            "HIT, HIT": 20
-          }
-        },
-        "wall_seconds": 4.4778819080000005
-      },
-      "compile_redis": {
-        "version": "8.10.3",
-        "jobs": 4,
-        "seconds": 41.421974250000005,
-        "github_download": {
-          "mb_per_second": 8.664944,
-          "bytes": 4780701,
-          "seconds": 0.551729,
-          "connect_seconds": 0.014548,
-          "ttfb_seconds": 0.399273
-        },
-        "cpu_accounting": {
-          "wall_seconds": 41.421975527,
-          "steal_pct": 0.0,
-          "cpu_per_wall": 3.6334336565357024,
-          "nr_throttled": 0,
-          "throttled_ms": 0.0
-        },
-        "wall_seconds": 42.149680082
-      },
-      "posthog_lint": {
-        "seconds": 7.566628398000006,
-        "ruff_check_seconds": 2.998799742999978,
-        "ruff_format_seconds": 2.4662923840000133,
-        "oxlint_seconds": 2.1015362710000147,
-        "setup_seconds": 13.775548748000006,
-        "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
-        "ruff": "0.15.22",
-        "oxlint": "1.78.0",
-        "wall_seconds": 22.560656584999975
-      },
-      "posthog_typecheck": {
-        "seconds": 31.075925959000017,
-        "diagnostics": 720,
-        "setup_seconds": 13.793695110000016,
-        "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
-        "ty": "0.0.82",
-        "wall_seconds": 46.201519699000016
-      },
-      "zod_test": {
-        "seconds": 53.811877091999975,
-        "tests": 8323,
-        "setup_seconds": 21.17212332600002,
-        "commit": "b500a2ee95134f81d74da7911d7378dd2853d042",
-        "nub": "0.8.3",
-        "node": "24.23.0",
-        "wall_seconds": 76.41005064200004
-      },
-      "cache": {
-        "size_mb": 1024,
-        "save_seconds": 4.51150369644165,
-        "restore_seconds": 4.1793599128723145
-      },
-      "docker": {
-        "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
-        "cache": "flamewill",
-        "fetch_seconds": 0.9801587030000007,
-        "build_seconds": 162.51464457100002,
-        "unique_edit": true,
-        "cached_seconds": 28.503153756000003
-      }
-    },
-    "only": null,
-    "cpu_accounting": {
-      "wall_seconds": 323.618644023,
-      "steal_pct": 0.0,
-      "cpu_per_wall": 2.099440228640575,
-      "nr_throttled": 0,
-      "throttled_ms": 0.0
-    },
-    "timing": {
-      "queue_seconds": 33.0,
-      "job_seconds": 351.0
-    }
-  },
-  {
-    "schema_version": 1,
-    "benchmark_version": 6,
-    "spec": {
-      "provider": "flamewill",
-      "name": "FlameWill",
-      "label": "flamewill-4vcpu-16gb-ubuntu-2404",
-      "arch": "arm64",
-      "price_per_minute": 0.0022,
-      "billing": {
-        "increment_seconds": 60
-      },
-      "docker_cache": "flamewill",
-      "enabled": true,
-      "notes": "A fresh ARM64 machine per job, 190 GB local NVMe. Prepaid credit from $10, billed per minute, no subscription.",
-      "pricing_source": "https://flamewill.com/pricing/",
-      "rep": 2,
-      "slug": "flamewill-4vcpu-16gb-ubuntu-2404"
-    },
-    "github": {
-      "repository": "lockyer-labs/runnersbench",
-      "run_id": "52535707908",
-      "run_attempt": "1",
-      "sha": "7b495d90bec070d913a518051e159360a7789ce7"
-    },
-    "started_at": "2026-12-29T13:57:53.018237+00:00",
-    "finished_at": "2026-12-29T14:04:11.219331+00:00",
-    "system": {
-      "cpu": {
-        "model": "Neoverse-V1",
-        "vendor": "ARM",
-        "arch": "aarch64",
-        "logical_cpus": 4,
-        "available_cpus": 4,
-        "threads_per_core": "1",
-        "sockets": "1",
-        "max_mhz": null,
-        "l3_cache": "32 MiB (1 instance)",
-        "hypervisor": null,
-        "flags": {
-          "avx2": false,
-          "avx512f": false,
-          "sha_ni": false,
-          "aes": true,
-          "vaes": false,
-          "asimd": true,
-          "sve": true,
-          "sve2": false,
-          "sha2": true
-        },
-        "cgroup_cpu_max": null,
-        "lscpu": {
-          "Architecture": "aarch64",
-          "CPU op-mode(s)": "32-bit, 64-bit",
-          "Byte Order": "Little Endian",
-          "CPU(s)": "4",
-          "On-line CPU(s) list": "0-3",
-          "Vendor ID": "ARM",
-          "Model name": "Neoverse-V1",
-          "Model": "1",
-          "Thread(s) per core": "1",
-          "Core(s) per socket": "4",
-          "Socket(s)": "1",
-          "Stepping": "r1p1",
-          "BogoMIPS": "2100.00",
-          "Flags": "fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs paca pacg dcpodp svei8mm svebf16 i8mm bf16 dgh rng",
-          "L1d cache": "256 KiB (4 instances)",
-          "L1i cache": "256 KiB (4 instances)",
-          "L2 cache": "4 MiB (4 instances)",
-          "L3 cache": "32 MiB (1 instance)",
-          "NUMA node(s)": "1",
-          "NUMA node0 CPU(s)": "0-3",
-          "Vulnerability Gather data sampling": "Not affected",
-          "Vulnerability Indirect target selection": "Not affected",
-          "Vulnerability Itlb multihit": "Not affected",
-          "Vulnerability L1tf": "Not affected",
-          "Vulnerability Mds": "Not affected",
-          "Vulnerability Meltdown": "Not affected",
-          "Vulnerability Mmio stale data": "Not affected",
-          "Vulnerability Reg file data sampling": "Not affected",
-          "Vulnerability Retbleed": "Not affected",
-          "Vulnerability Spec rstack overflow": "Not affected",
-          "Vulnerability Spec store bypass": "Mitigation; Speculative Store Bypass disabled via prctl",
-          "Vulnerability Spectre v1": "Mitigation; __user pointer sanitization",
-          "Vulnerability Spectre v2": "Mitigation; CSV2, BHB",
-          "Vulnerability Srbds": "Not affected",
-          "Vulnerability Tsa": "Not affected",
-          "Vulnerability Tsx async abort": "Not affected",
-          "Vulnerability Vmscape": "Not affected"
-        }
-      },
-      "memory": {
-        "total_bytes": 33022402560,
-        "cgroup_max": null
-      },
-      "disk": {
-        "workdir": "/opt/actions-runner/_work/_temp",
-        "total_bytes": 189868064768,
-        "free_bytes": 179575947264,
-        "mount": "/dev/nvme1n1p3[/_work] ext4   rw,noatime",
-        "devices": [
-          {
-            "name": "loop0",
-            "size": "115.9M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop1",
-            "size": "84.5M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop2",
-            "size": "45M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop3",
-            "size": "195.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop4",
-            "size": "125M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop5",
-            "size": "9.2M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop6",
-            "size": "178.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop7",
-            "size": "2.6G",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop8",
-            "size": "41.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop9",
-            "size": "245.7M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop10",
-            "size": "241.9M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop11",
-            "size": "71.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop12",
-            "size": "38.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop13",
-            "size": "148.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop14",
-            "size": "81.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop15",
-            "size": "210.2M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop16",
-            "size": "146.6M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop17",
-            "size": "196M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop18",
-            "size": "106.7M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop19",
-            "size": "144.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop20",
-            "size": "76.6M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop21",
-            "size": "135M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop22",
-            "size": "113.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop23",
-            "size": "73.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop24",
-            "size": "52.8M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop25",
-            "size": "214.2M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop26",
-            "size": "96M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "nvme0n1",
-            "size": "20G",
-            "type": "disk",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "nvme1n1",
-            "size": "220.7G",
-            "type": "disk",
-            "rota": false,
-            "model": null
-          }
-        ]
-      },
-      "os": {
-        "pretty_name": "Ubuntu 24.04.5 LTS",
-        "kernel": "6.8.0-163-generic",
-        "image_os": "ubuntu24",
-        "image_version": "20261218-node24.16.0-bun1.4.2-pw1.61.1"
-      },
-      "virtualization": null,
-      "virtualization_layers": {
-        "vm": null,
-        "container": null
-      },
-      "dmi": {
-        "sys_vendor": "Amazon EC2",
-        "product_name": "r7gd.xlarge",
-        "product_version": null,
-        "board_vendor": "Amazon EC2",
-        "bios_vendor": "Amazon EC2",
-        "chassis_vendor": "Amazon EC2"
-      },
-      "network": {
-        "ip": "51.20.193.7",
-        "city": "Stockholm",
-        "region": "Stockholm",
-        "country": "SE",
-        "loc": "59.3294,18.0687",
-        "org": "AS16509 Amazon.com, Inc."
-      },
-      "runner": {
-        "name": "flamewill-b08f30-b605a39ffb34df82",
-        "environment": "self-hosted"
-      },
-      "tools": {
-        "docker": "Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2",
-        "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
-        "python": "3.12.16"
-      },
-      "wall_seconds": 0.372693267999999
-    },
-    "benchmarks": {
-      "apt_install": {
-        "manager": "apt",
-        "update_seconds": 3.489030953000004,
-        "seconds": 11.400258948000001,
-        "wall_seconds": 11.400263543000001
-      },
-      "cpu_single": {
-        "threads": 1,
-        "events_per_second": 3016.76,
-        "wall_seconds": 15.007221899999998
-      },
-      "cpu_multi": {
-        "threads": 4,
-        "events_per_second": 11967.48,
-        "wall_seconds": 15.007456314999999,
-        "cpu_accounting": {
-          "wall_seconds": 15.007692130999999,
-          "steal_pct": 0.0,
-          "cpu_per_wall": 3.994484926577816,
-          "nr_throttled": 0,
-          "throttled_ms": 0.0
-        }
-      },
-      "memory": {
-        "threads": 4,
-        "buffer": "256M",
-        "mib_per_second": 77662.08,
-        "wall_seconds": 13.872033352000003
-      },
-      "disk": {
-        "seq_write": {
-          "mb_per_second": 150.629545,
-          "iops": 142.658546,
-          "p99_latency_us": 175112.192,
-          "direct": true
-        },
-        "seq_read": {
-          "mb_per_second": 314.809656,
-          "iops": 299.162902,
-          "p99_latency_us": 69730.304,
-          "direct": true
-        },
-        "rand_read": {
-          "mb_per_second": 285.708082,
-          "iops": 69750.883274,
-          "p99_latency_us": 497.664,
-          "direct": true
-        },
-        "rand_write": {
-          "mb_per_second": 137.385426,
-          "iops": 33539.29738,
-          "p99_latency_us": 962.56,
-          "direct": true
-        },
-        "wall_seconds": 69.370552825
-      },
-      "fsync": {
-        "writes_per_second": 12800.719928,
-        "sync_mean_us": 74.515243353,
-        "sync_p99_us": 187.392,
-        "wall_seconds": 10.319811854999983
-      },
-      "download": {
-        "mb_per_second": 598.5522526964684,
-        "bytes": 1000000000,
-        "seconds": 1.6706979140000158,
-        "streams": 4,
-        "requests": 20,
-        "errors": [],
-        "cache_status": {
-          "HIT, HIT": 20
-        },
-        "warmup": {
-          "mb_per_second": 575.0294869083077,
-          "bytes": 1000000000,
-          "requests": 20,
-          "cache_status": {
-            "HIT, HIT": 20
-          }
-        },
-        "wall_seconds": 3.40992535700002
-      },
-      "compile_redis": {
-        "version": "8.10.3",
-        "jobs": 4,
-        "seconds": 51.05093493799998,
-        "github_download": {
-          "mb_per_second": 12.942255,
-          "bytes": 4780701,
-          "seconds": 0.369387,
-          "connect_seconds": 0.01489,
-          "ttfb_seconds": 0.217492
-        },
-        "cpu_accounting": {
-          "wall_seconds": 51.050935881000015,
-          "steal_pct": 0.0,
-          "cpu_per_wall": 3.6535471246750904,
-          "nr_throttled": 0,
-          "throttled_ms": 0.0
-        },
-        "wall_seconds": 51.61775106499999
-      },
-      "posthog_lint": {
-        "seconds": 9.803455642999978,
-        "ruff_check_seconds": 4.072423686000008,
-        "ruff_format_seconds": 3.1515447019999954,
-        "oxlint_seconds": 2.579487254999975,
-        "setup_seconds": 13.996103199000004,
-        "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
-        "ruff": "0.15.22",
-        "oxlint": "1.78.0",
-        "wall_seconds": 25.223221592999977
-      },
-      "posthog_typecheck": {
-        "seconds": 44.63978729500002,
-        "diagnostics": 720,
-        "setup_seconds": 18.542361360999962,
-        "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
-        "ty": "0.0.82",
-        "wall_seconds": 64.72313380599996
-      },
-      "zod_test": {
-        "seconds": 66.538546317,
-        "tests": 8323,
-        "setup_seconds": 24.716315472999952,
-        "commit": "b500a2ee95134f81d74da7911d7378dd2853d042",
-        "nub": "0.8.3",
-        "node": "24.23.0",
-        "wall_seconds": 92.86597962600001
-      },
-      "cache": {
-        "size_mb": 1024,
-        "save_seconds": 6.806199789047241,
-        "restore_seconds": 5.01715350151062
-      },
-      "docker": {
-        "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
-        "cache": "flamewill",
-        "fetch_seconds": 0.6755060119999996,
-        "build_seconds": 157.435279016,
-        "unique_edit": true,
-        "cached_seconds": 27.59407355799999
-      }
-    },
-    "only": null,
-    "cpu_accounting": {
-      "wall_seconds": 378.201097886,
-      "steal_pct": 0.0,
-      "cpu_per_wall": 2.133859485101918,
-      "nr_throttled": 0,
-      "throttled_ms": 0.0
-    },
-    "timing": {
-      "queue_seconds": 32.0,
-      "job_seconds": 410.0
-    }
-  },
-  {
-    "schema_version": 1,
-    "benchmark_version": 6,
-    "spec": {
-      "provider": "flamewill",
-      "name": "FlameWill",
-      "label": "flamewill-4vcpu-16gb-ubuntu-2404",
-      "arch": "arm64",
-      "price_per_minute": 0.0022,
-      "billing": {
-        "increment_seconds": 60
-      },
-      "docker_cache": "flamewill",
-      "enabled": true,
-      "notes": "A fresh ARM64 machine per job, 190 GB local NVMe. Prepaid credit from $10, billed per minute, no subscription.",
-      "pricing_source": "https://flamewill.com/pricing/",
-      "rep": 3,
-      "slug": "flamewill-4vcpu-16gb-ubuntu-2404"
-    },
-    "github": {
-      "repository": "lockyer-labs/runnersbench",
-      "run_id": "52535707908",
-      "run_attempt": "1",
-      "sha": "7b495d90bec070d913a518051e159360a7789ce7"
-    },
-    "started_at": "2026-12-29T13:57:47.625014+00:00",
-    "finished_at": "2026-12-29T14:02:55.629722+00:00",
+    "started_at": "2026-12-30T13:09:19.798421+00:00",
+    "finished_at": "2026-12-30T13:14:46.558524+00:00",
     "system": {
       "cpu": {
         "model": "Neoverse-V2",
@@ -1101,19 +97,19 @@
       "disk": {
         "workdir": "/opt/actions-runner/_work/_temp",
         "total_bytes": 878863015936,
-        "free_bytes": 868693200896,
+        "free_bytes": 868715225088,
         "mount": "/dev/nvme1n1p3[/_work] ext4   rw,noatime",
         "devices": [
           {
             "name": "loop0",
-            "size": "96M",
+            "size": "245.7M",
             "type": "loop",
             "rota": false,
             "model": null
           },
           {
             "name": "loop1",
-            "size": "125M",
+            "size": "9.2M",
             "type": "loop",
             "rota": false,
             "model": null
@@ -1127,168 +123,168 @@
           },
           {
             "name": "loop3",
-            "size": "38.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop4",
-            "size": "71.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop5",
-            "size": "52.8M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop6",
-            "size": "81.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop7",
-            "size": "115.9M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop8",
-            "size": "214.2M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop9",
-            "size": "210.2M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop10",
-            "size": "9.2M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop11",
-            "size": "146.6M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop12",
-            "size": "135M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop13",
-            "size": "45M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop14",
-            "size": "144.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop15",
             "size": "84.5M",
             "type": "loop",
             "rota": false,
             "model": null
           },
           {
-            "name": "loop16",
-            "size": "113.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop17",
-            "size": "106.7M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop18",
-            "size": "73.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop19",
-            "size": "41.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop20",
-            "size": "2.6G",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop21",
-            "size": "178.3M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop22",
-            "size": "148.1M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop23",
-            "size": "241.9M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop24",
-            "size": "245.7M",
-            "type": "loop",
-            "rota": false,
-            "model": null
-          },
-          {
-            "name": "loop25",
+            "name": "loop4",
             "size": "196M",
             "type": "loop",
             "rota": false,
             "model": null
           },
           {
-            "name": "loop26",
+            "name": "loop5",
+            "size": "144.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop6",
+            "size": "115.9M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop7",
+            "size": "41.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop8",
+            "size": "96M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop9",
+            "size": "113.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop10",
+            "size": "38.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop11",
+            "size": "45M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop12",
+            "size": "178.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop13",
+            "size": "148.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop14",
+            "size": "52.8M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop15",
+            "size": "135M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop16",
+            "size": "214.2M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop17",
+            "size": "210.2M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop18",
+            "size": "241.9M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop19",
+            "size": "2.6G",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop20",
+            "size": "146.6M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop21",
+            "size": "71.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop22",
+            "size": "125M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop23",
+            "size": "106.7M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop24",
             "size": "195.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop25",
+            "size": "73.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop26",
+            "size": "81.3M",
             "type": "loop",
             "rota": false,
             "model": null
@@ -1329,15 +325,15 @@
         "chassis_vendor": "Amazon EC2"
       },
       "network": {
-        "ip": "13.53.133.231",
+        "ip": "13.48.47.243",
         "city": "Stockholm",
         "region": "Stockholm",
         "country": "SE",
-        "loc": "59.3355,18.0582",
+        "loc": "59.3294,18.0687",
         "org": "AS16509 Amazon.com, Inc."
       },
       "runner": {
-        "name": "flamewill-b08f30-150e0dc9ef6110a1",
+        "name": "flamewill-b08f30-b5344bb034712ae3",
         "environment": "self-hosted"
       },
       "tools": {
@@ -1345,28 +341,28 @@
         "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
         "python": "3.12.16"
       },
-      "wall_seconds": 0.36302704100000227
+      "wall_seconds": 0.306431417000006
     },
     "benchmarks": {
       "apt_install": {
         "manager": "apt",
-        "update_seconds": 1.7940413890000002,
-        "seconds": 5.0440589350000025,
-        "wall_seconds": 5.044063172000001
+        "update_seconds": 2.187528534000002,
+        "seconds": 5.181845193000001,
+        "wall_seconds": 5.181849800000002
       },
       "cpu_single": {
         "threads": 1,
-        "events_per_second": 3330.93,
-        "wall_seconds": 15.005738901
+        "events_per_second": 3332.15,
+        "wall_seconds": 15.006228818000004
       },
       "cpu_multi": {
         "threads": 4,
-        "events_per_second": 13297.75,
-        "wall_seconds": 15.006163410999996,
+        "events_per_second": 13291.7,
+        "wall_seconds": 15.006084702999999,
         "cpu_accounting": {
-          "wall_seconds": 15.006357156,
+          "wall_seconds": 15.006288707999992,
           "steal_pct": 0.0,
-          "cpu_per_wall": 3.9953067474492405,
+          "cpu_per_wall": 3.9951250550070405,
           "nr_throttled": 0,
           "throttled_ms": 0.0
         }
@@ -1374,46 +370,46 @@
       "memory": {
         "threads": 4,
         "buffer": "256M",
-        "mib_per_second": 97994.85,
-        "wall_seconds": 10.998388329999997
+        "mib_per_second": 86191.44,
+        "wall_seconds": 12.455841559999996
       },
       "disk": {
         "seq_write": {
-          "mb_per_second": 825.736147,
-          "iops": 786.484687,
-          "p99_latency_us": 26869.76,
+          "mb_per_second": 825.805958,
+          "iops": 786.551265,
+          "p99_latency_us": 27394.048,
           "direct": true
         },
         "seq_read": {
-          "mb_per_second": 1057.863467,
+          "mb_per_second": 1057.793636,
           "iops": 1007.791689,
-          "p99_latency_us": 15794.176,
+          "p99_latency_us": 16056.32,
           "direct": true
         },
         "rand_read": {
-          "mb_per_second": 614.607516,
-          "iops": 150048.59676,
-          "p99_latency_us": 248.832,
+          "mb_per_second": 646.823139,
+          "iops": 157913.672422,
+          "p99_latency_us": 643.072,
           "direct": true
         },
         "rand_write": {
-          "mb_per_second": 337.934335,
-          "iops": 82501.433238,
-          "p99_latency_us": 460.8,
+          "mb_per_second": 337.935154,
+          "iops": 82501.633224,
+          "p99_latency_us": 774.144,
           "direct": true
         },
-        "wall_seconds": 69.20564277700001
+        "wall_seconds": 69.201171196
       },
       "fsync": {
-        "writes_per_second": 39532.346765,
-        "sync_mean_us": 22.649030022999998,
-        "sync_p99_us": 74.24,
-        "wall_seconds": 10.276888763999978
+        "writes_per_second": 23929.007099,
+        "sync_mean_us": 39.14132953399999,
+        "sync_p99_us": 230.4,
+        "wall_seconds": 10.297432735000001
       },
       "download": {
-        "mb_per_second": 496.5954732812781,
+        "mb_per_second": 645.2050189886809,
         "bytes": 1000000000,
-        "seconds": 2.0137114690000146,
+        "seconds": 1.5498949489999916,
         "streams": 4,
         "requests": 20,
         "errors": [],
@@ -1421,88 +417,1093 @@
           "HIT, HIT": 20
         },
         "warmup": {
-          "mb_per_second": 522.034647076186,
+          "mb_per_second": 247.67467185459552,
           "bytes": 1000000000,
           "requests": 20,
           "cache_status": {
             "HIT, HIT": 20
           }
         },
-        "wall_seconds": 3.9294603890000133
+        "wall_seconds": 5.5876168949999965
       },
       "compile_redis": {
         "version": "8.10.3",
         "jobs": 4,
-        "seconds": 39.69761028100001,
+        "seconds": 40.710700946,
         "github_download": {
-          "mb_per_second": 8.159376,
+          "mb_per_second": 8.119893,
           "bytes": 4780701,
-          "seconds": 0.585915,
-          "connect_seconds": 0.01728,
-          "ttfb_seconds": 0.426394
+          "seconds": 0.588764,
+          "connect_seconds": 0.021942,
+          "ttfb_seconds": 0.421105
         },
         "cpu_accounting": {
-          "wall_seconds": 39.69761158700001,
+          "wall_seconds": 40.710702311999995,
           "steal_pct": 0.0,
-          "cpu_per_wall": 3.628127593629981,
+          "cpu_per_wall": 3.6507107851143967,
           "nr_throttled": 0,
           "throttled_ms": 0.0
         },
-        "wall_seconds": 40.456249724
+        "wall_seconds": 41.474407985
       },
       "posthog_lint": {
-        "seconds": 7.474075462000002,
-        "ruff_check_seconds": 3.0078480459999923,
-        "ruff_format_seconds": 2.466595917999996,
-        "oxlint_seconds": 1.9996314980000136,
-        "setup_seconds": 13.513818945999986,
+        "seconds": 7.5610725340000045,
+        "ruff_check_seconds": 2.9687737130000187,
+        "ruff_format_seconds": 2.5519331419999958,
+        "oxlint_seconds": 2.04036567899999,
+        "setup_seconds": 21.545439681000005,
         "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
         "ruff": "0.15.22",
         "oxlint": "1.78.0",
-        "wall_seconds": 22.26748984300002
+        "wall_seconds": 30.47488496599999
       },
       "posthog_typecheck": {
-        "seconds": 27.419163335000007,
+        "seconds": 29.450488016999998,
         "diagnostics": 720,
-        "setup_seconds": 13.160420279000022,
+        "setup_seconds": 13.48213397500001,
         "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
         "ty": "0.0.82",
-        "wall_seconds": 41.81174473299998
+        "wall_seconds": 44.22987284000001
       },
       "zod_test": {
-        "seconds": 48.62078932500003,
+        "seconds": 51.475133443000004,
         "tests": 8323,
-        "setup_seconds": 18.70553153000003,
+        "setup_seconds": 19.712407482000003,
         "commit": "b500a2ee95134f81d74da7911d7378dd2853d042",
         "nub": "0.8.3",
         "node": "24.23.0",
-        "wall_seconds": 68.63098121399997
+        "wall_seconds": 72.52965744400001
       },
       "cache": {
         "size_mb": 1024,
-        "save_seconds": 5.231333017349243,
-        "restore_seconds": 4.61009407043457
+        "save_seconds": 4.395995140075684,
+        "restore_seconds": 4.210477352142334
       },
       "docker": {
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
         "cache": "flamewill",
-        "fetch_seconds": 0.7896962479999985,
-        "build_seconds": 171.20267963700002,
+        "fetch_seconds": 0.5676204829999989,
+        "build_seconds": 171.259122697,
         "unique_edit": true,
-        "cached_seconds": 28.805030339000005
+        "cached_seconds": 28.618321621
       }
     },
     "only": null,
     "cpu_accounting": {
-      "wall_seconds": 308.004711863,
+      "wall_seconds": 326.76010522999997,
       "steal_pct": 0.0,
-      "cpu_per_wall": 2.087653127482051,
+      "cpu_per_wall": 2.046434033093851,
       "nr_throttled": 0,
       "throttled_ms": 0.0
     },
     "timing": {
-      "queue_seconds": 31.0,
-      "job_seconds": 335.0
+      "queue_seconds": 30.0,
+      "job_seconds": 356.0
+    }
+  },
+  {
+    "schema_version": 1,
+    "benchmark_version": 6,
+    "spec": {
+      "provider": "flamewill",
+      "name": "FlameWill",
+      "label": "flamewill-4vcpu-16gb-ubuntu-2404",
+      "arch": "arm64",
+      "price_per_minute": 0.0022,
+      "billing": {
+        "increment_seconds": 60
+      },
+      "docker_cache": "flamewill",
+      "enabled": true,
+      "notes": "A fresh ARM64 machine per job, 190 GB local NVMe. Prepaid credit from $10, billed per minute, no subscription.",
+      "pricing_source": "https://flamewill.com/pricing/",
+      "rep": 2,
+      "slug": "flamewill-4vcpu-16gb-ubuntu-2404"
+    },
+    "github": {
+      "repository": "lockyer-labs/runnersbench",
+      "run_id": "52756465299",
+      "run_attempt": "1",
+      "sha": "2ef9f80af59ecd83c018da66e0503783ef67941a"
+    },
+    "started_at": "2026-12-30T13:09:19.897640+00:00",
+    "finished_at": "2026-12-30T13:14:39.282830+00:00",
+    "system": {
+      "cpu": {
+        "model": "Neoverse-V2",
+        "vendor": "ARM",
+        "arch": "aarch64",
+        "logical_cpus": 4,
+        "available_cpus": 4,
+        "threads_per_core": "1",
+        "sockets": "1",
+        "max_mhz": null,
+        "l3_cache": "36 MiB (1 instance)",
+        "hypervisor": null,
+        "flags": {
+          "avx2": false,
+          "avx512f": false,
+          "sha_ni": false,
+          "aes": true,
+          "vaes": false,
+          "asimd": true,
+          "sve": true,
+          "sve2": true,
+          "sha2": true
+        },
+        "cgroup_cpu_max": null,
+        "lscpu": {
+          "Architecture": "aarch64",
+          "CPU op-mode(s)": "64-bit",
+          "Byte Order": "Little Endian",
+          "CPU(s)": "4",
+          "On-line CPU(s) list": "0-3",
+          "Vendor ID": "ARM",
+          "Model name": "Neoverse-V2",
+          "Model": "1",
+          "Thread(s) per core": "1",
+          "Core(s) per socket": "4",
+          "Socket(s)": "1",
+          "Stepping": "r0p1",
+          "BogoMIPS": "2000.00",
+          "Flags": "fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 flagm2 frint svei8mm svebf16 i8mm bf16 dgh rng bti",
+          "L1d cache": "256 KiB (4 instances)",
+          "L1i cache": "256 KiB (4 instances)",
+          "L2 cache": "8 MiB (4 instances)",
+          "L3 cache": "36 MiB (1 instance)",
+          "NUMA node(s)": "1",
+          "NUMA node0 CPU(s)": "0-3",
+          "Vulnerability Gather data sampling": "Not affected",
+          "Vulnerability Indirect target selection": "Not affected",
+          "Vulnerability Itlb multihit": "Not affected",
+          "Vulnerability L1tf": "Not affected",
+          "Vulnerability Mds": "Not affected",
+          "Vulnerability Meltdown": "Not affected",
+          "Vulnerability Mmio stale data": "Not affected",
+          "Vulnerability Reg file data sampling": "Not affected",
+          "Vulnerability Retbleed": "Not affected",
+          "Vulnerability Spec rstack overflow": "Not affected",
+          "Vulnerability Spec store bypass": "Mitigation; Speculative Store Bypass disabled via prctl",
+          "Vulnerability Spectre v1": "Mitigation; __user pointer sanitization",
+          "Vulnerability Spectre v2": "Mitigation; CSV2, BHB",
+          "Vulnerability Srbds": "Not affected",
+          "Vulnerability Tsa": "Not affected",
+          "Vulnerability Tsx async abort": "Not affected",
+          "Vulnerability Vmscape": "Not affected"
+        }
+      },
+      "memory": {
+        "total_bytes": 33022332928,
+        "cgroup_max": null
+      },
+      "disk": {
+        "workdir": "/opt/actions-runner/_work/_temp",
+        "total_bytes": 878863015936,
+        "free_bytes": 868614053888,
+        "mount": "/dev/nvme0n1p3[/_work] ext4   rw,noatime",
+        "devices": [
+          {
+            "name": "loop0",
+            "size": "84.5M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop1",
+            "size": "178.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop2",
+            "size": "115.9M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop3",
+            "size": "125M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop4",
+            "size": "144.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop5",
+            "size": "9.2M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop6",
+            "size": "196M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop7",
+            "size": "45M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop8",
+            "size": "52.8M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop9",
+            "size": "148.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop10",
+            "size": "210.2M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop11",
+            "size": "96M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop12",
+            "size": "76.6M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop13",
+            "size": "135M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop14",
+            "size": "38.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop15",
+            "size": "106.7M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop16",
+            "size": "245.7M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop17",
+            "size": "214.2M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop18",
+            "size": "113.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop19",
+            "size": "241.9M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop20",
+            "size": "2.6G",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop21",
+            "size": "146.6M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop22",
+            "size": "71.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop23",
+            "size": "81.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop24",
+            "size": "41.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop25",
+            "size": "73.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop26",
+            "size": "195.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "nvme1n1",
+            "size": "20G",
+            "type": "disk",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "nvme0n1",
+            "size": "872.6G",
+            "type": "disk",
+            "rota": false,
+            "model": null
+          }
+        ]
+      },
+      "os": {
+        "pretty_name": "Ubuntu 24.04.5 LTS",
+        "kernel": "6.8.0-163-generic",
+        "image_os": "ubuntu24",
+        "image_version": "20261218-node24.16.0-bun1.4.2-pw1.61.1"
+      },
+      "virtualization": null,
+      "virtualization_layers": {
+        "vm": null,
+        "container": null
+      },
+      "dmi": {
+        "sys_vendor": "Amazon EC2",
+        "product_name": "i8g.xlarge",
+        "product_version": null,
+        "board_vendor": "Amazon EC2",
+        "bios_vendor": "Amazon EC2",
+        "chassis_vendor": "Amazon EC2"
+      },
+      "network": {
+        "ip": "16.16.173.103",
+        "city": "Stockholm",
+        "region": "Stockholm",
+        "country": "SE",
+        "loc": "59.3294,18.0687",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      "runner": {
+        "name": "flamewill-b08f30-43fdc788431b3b74",
+        "environment": "self-hosted"
+      },
+      "tools": {
+        "docker": "Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2",
+        "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+        "python": "3.12.16"
+      },
+      "wall_seconds": 0.268242665999999
+    },
+    "benchmarks": {
+      "apt_install": {
+        "manager": "apt",
+        "update_seconds": 3.2874599770000046,
+        "seconds": 7.578673922,
+        "wall_seconds": 7.5786779259999975
+      },
+      "cpu_single": {
+        "threads": 1,
+        "events_per_second": 3331.67,
+        "wall_seconds": 15.006206408999994
+      },
+      "cpu_multi": {
+        "threads": 4,
+        "events_per_second": 13276.01,
+        "wall_seconds": 15.00629860299999,
+        "cpu_accounting": {
+          "wall_seconds": 15.00650224600001,
+          "steal_pct": 0.0,
+          "cpu_per_wall": 3.990003734278584,
+          "nr_throttled": 0,
+          "throttled_ms": 0.0
+        }
+      },
+      "memory": {
+        "threads": 4,
+        "buffer": "256M",
+        "mib_per_second": 84634.14,
+        "wall_seconds": 12.688671400000004
+      },
+      "disk": {
+        "seq_write": {
+          "mb_per_second": 825.736147,
+          "iops": 786.484687,
+          "p99_latency_us": 27394.048,
+          "direct": true
+        },
+        "seq_read": {
+          "mb_per_second": 1057.863467,
+          "iops": 1007.791689,
+          "p99_latency_us": 16711.68,
+          "direct": true
+        },
+        "rand_read": {
+          "mb_per_second": 629.849355,
+          "iops": 153769.682021,
+          "p99_latency_us": 651.264,
+          "direct": true
+        },
+        "rand_write": {
+          "mb_per_second": 337.938703,
+          "iops": 82502.499833,
+          "p99_latency_us": 749.568,
+          "direct": true
+        },
+        "wall_seconds": 69.15317838800001
+      },
+      "fsync": {
+        "writes_per_second": 28768.223178,
+        "sync_mean_us": 32.118082715,
+        "sync_p99_us": 191.488,
+        "wall_seconds": 10.279611478000021
+      },
+      "download": {
+        "mb_per_second": 603.3895056722052,
+        "bytes": 1000000000,
+        "seconds": 1.6573042629999861,
+        "streams": 4,
+        "requests": 20,
+        "errors": [],
+        "cache_status": {
+          "HIT, HIT": 20
+        },
+        "warmup": {
+          "mb_per_second": 614.4132586488249,
+          "bytes": 1000000000,
+          "requests": 20,
+          "cache_status": {
+            "HIT, HIT": 20
+          }
+        },
+        "wall_seconds": 3.2850396100000125
+      },
+      "compile_redis": {
+        "version": "8.10.3",
+        "jobs": 4,
+        "seconds": 40.78016754500001,
+        "github_download": {
+          "mb_per_second": 8.577787,
+          "bytes": 4780701,
+          "seconds": 0.557335,
+          "connect_seconds": 0.023224,
+          "ttfb_seconds": 0.418619
+        },
+        "cpu_accounting": {
+          "wall_seconds": 40.78016907200001,
+          "steal_pct": 0.0,
+          "cpu_per_wall": 3.6382389621300186,
+          "nr_throttled": 0,
+          "throttled_ms": 0.0
+        },
+        "wall_seconds": 41.513561299
+      },
+      "posthog_lint": {
+        "seconds": 7.509711431999989,
+        "ruff_check_seconds": 2.98677139199998,
+        "ruff_format_seconds": 2.4941523969999935,
+        "oxlint_seconds": 2.0287876430000154,
+        "setup_seconds": 13.484161319999998,
+        "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
+        "ruff": "0.15.22",
+        "oxlint": "1.78.0",
+        "wall_seconds": 22.302610506999997
+      },
+      "posthog_typecheck": {
+        "seconds": 29.474493764000016,
+        "diagnostics": 720,
+        "setup_seconds": 13.323758572000003,
+        "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
+        "ty": "0.0.82",
+        "wall_seconds": 43.97071153600001
+      },
+      "zod_test": {
+        "seconds": 51.462137005000045,
+        "tests": 8323,
+        "setup_seconds": 20.513169025000025,
+        "commit": "b500a2ee95134f81d74da7911d7378dd2853d042",
+        "nub": "0.8.3",
+        "node": "24.23.0",
+        "wall_seconds": 73.323764933
+      },
+      "cache": {
+        "size_mb": 1024,
+        "save_seconds": 4.660496473312378,
+        "restore_seconds": 4.3304431438446045
+      },
+      "docker": {
+        "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
+        "cache": "flamewill",
+        "fetch_seconds": 0.6018382410000029,
+        "build_seconds": 164.77244916200002,
+        "unique_edit": true,
+        "cached_seconds": 28.785489618
+      }
+    },
+    "only": null,
+    "cpu_accounting": {
+      "wall_seconds": 319.385191034,
+      "steal_pct": 0.0,
+      "cpu_per_wall": 2.086305247412256,
+      "nr_throttled": 0,
+      "throttled_ms": 0.0
+    },
+    "timing": {
+      "queue_seconds": 30.0,
+      "job_seconds": 349.0
+    }
+  },
+  {
+    "schema_version": 1,
+    "benchmark_version": 6,
+    "spec": {
+      "provider": "flamewill",
+      "name": "FlameWill",
+      "label": "flamewill-4vcpu-16gb-ubuntu-2404",
+      "arch": "arm64",
+      "price_per_minute": 0.0022,
+      "billing": {
+        "increment_seconds": 60
+      },
+      "docker_cache": "flamewill",
+      "enabled": true,
+      "notes": "A fresh ARM64 machine per job, 190 GB local NVMe. Prepaid credit from $10, billed per minute, no subscription.",
+      "pricing_source": "https://flamewill.com/pricing/",
+      "rep": 3,
+      "slug": "flamewill-4vcpu-16gb-ubuntu-2404"
+    },
+    "github": {
+      "repository": "lockyer-labs/runnersbench",
+      "run_id": "52756465299",
+      "run_attempt": "1",
+      "sha": "2ef9f80af59ecd83c018da66e0503783ef67941a"
+    },
+    "started_at": "2026-12-30T13:09:18.931703+00:00",
+    "finished_at": "2026-12-30T13:14:42.685017+00:00",
+    "system": {
+      "cpu": {
+        "model": "Neoverse-V2",
+        "vendor": "ARM",
+        "arch": "aarch64",
+        "logical_cpus": 4,
+        "available_cpus": 4,
+        "threads_per_core": "1",
+        "sockets": "1",
+        "max_mhz": null,
+        "l3_cache": "36 MiB (1 instance)",
+        "hypervisor": null,
+        "flags": {
+          "avx2": false,
+          "avx512f": false,
+          "sha_ni": false,
+          "aes": true,
+          "vaes": false,
+          "asimd": true,
+          "sve": true,
+          "sve2": true,
+          "sha2": true
+        },
+        "cgroup_cpu_max": null,
+        "lscpu": {
+          "Architecture": "aarch64",
+          "CPU op-mode(s)": "64-bit",
+          "Byte Order": "Little Endian",
+          "CPU(s)": "4",
+          "On-line CPU(s) list": "0-3",
+          "Vendor ID": "ARM",
+          "Model name": "Neoverse-V2",
+          "Model": "1",
+          "Thread(s) per core": "1",
+          "Core(s) per socket": "4",
+          "Socket(s)": "1",
+          "Stepping": "r0p1",
+          "BogoMIPS": "2000.00",
+          "Flags": "fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm ssbs sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 flagm2 frint svei8mm svebf16 i8mm bf16 dgh rng bti",
+          "L1d cache": "256 KiB (4 instances)",
+          "L1i cache": "256 KiB (4 instances)",
+          "L2 cache": "8 MiB (4 instances)",
+          "L3 cache": "36 MiB (1 instance)",
+          "NUMA node(s)": "1",
+          "NUMA node0 CPU(s)": "0-3",
+          "Vulnerability Gather data sampling": "Not affected",
+          "Vulnerability Indirect target selection": "Not affected",
+          "Vulnerability Itlb multihit": "Not affected",
+          "Vulnerability L1tf": "Not affected",
+          "Vulnerability Mds": "Not affected",
+          "Vulnerability Meltdown": "Not affected",
+          "Vulnerability Mmio stale data": "Not affected",
+          "Vulnerability Reg file data sampling": "Not affected",
+          "Vulnerability Retbleed": "Not affected",
+          "Vulnerability Spec rstack overflow": "Not affected",
+          "Vulnerability Spec store bypass": "Mitigation; Speculative Store Bypass disabled via prctl",
+          "Vulnerability Spectre v1": "Mitigation; __user pointer sanitization",
+          "Vulnerability Spectre v2": "Mitigation; CSV2, BHB",
+          "Vulnerability Srbds": "Not affected",
+          "Vulnerability Tsa": "Not affected",
+          "Vulnerability Tsx async abort": "Not affected",
+          "Vulnerability Vmscape": "Not affected"
+        }
+      },
+      "memory": {
+        "total_bytes": 33022332928,
+        "cgroup_max": null
+      },
+      "disk": {
+        "workdir": "/opt/actions-runner/_work/_temp",
+        "total_bytes": 878863015936,
+        "free_bytes": 868620558336,
+        "mount": "/dev/nvme1n1p3[/_work] ext4   rw,noatime",
+        "devices": [
+          {
+            "name": "loop0",
+            "size": "115.9M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop1",
+            "size": "41.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop2",
+            "size": "71.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop3",
+            "size": "73.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop4",
+            "size": "96M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop5",
+            "size": "38.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop6",
+            "size": "144.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop7",
+            "size": "178.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop8",
+            "size": "195.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop9",
+            "size": "45M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop10",
+            "size": "2.6G",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop11",
+            "size": "241.9M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop12",
+            "size": "125M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop13",
+            "size": "135M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop14",
+            "size": "214.2M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop15",
+            "size": "196M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop16",
+            "size": "210.2M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop17",
+            "size": "52.8M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop18",
+            "size": "148.1M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop19",
+            "size": "81.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop20",
+            "size": "113.3M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop21",
+            "size": "106.7M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop22",
+            "size": "245.7M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop23",
+            "size": "84.5M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop24",
+            "size": "146.6M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop25",
+            "size": "76.6M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "loop26",
+            "size": "9.2M",
+            "type": "loop",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "nvme0n1",
+            "size": "20G",
+            "type": "disk",
+            "rota": false,
+            "model": null
+          },
+          {
+            "name": "nvme1n1",
+            "size": "872.6G",
+            "type": "disk",
+            "rota": false,
+            "model": null
+          }
+        ]
+      },
+      "os": {
+        "pretty_name": "Ubuntu 24.04.5 LTS",
+        "kernel": "6.8.0-163-generic",
+        "image_os": "ubuntu24",
+        "image_version": "20261218-node24.16.0-bun1.4.2-pw1.61.1"
+      },
+      "virtualization": null,
+      "virtualization_layers": {
+        "vm": null,
+        "container": null
+      },
+      "dmi": {
+        "sys_vendor": "Amazon EC2",
+        "product_name": "i8g.xlarge",
+        "product_version": null,
+        "board_vendor": "Amazon EC2",
+        "bios_vendor": "Amazon EC2",
+        "chassis_vendor": "Amazon EC2"
+      },
+      "network": {
+        "ip": "13.48.85.212",
+        "city": "Stockholm",
+        "region": "Stockholm",
+        "country": "SE",
+        "loc": "59.3294,18.0687",
+        "org": "AS16509 Amazon.com, Inc."
+      },
+      "runner": {
+        "name": "flamewill-b08f30-d66c53c8a649f3e2",
+        "environment": "self-hosted"
+      },
+      "tools": {
+        "docker": "Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2",
+        "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+        "python": "3.12.16"
+      },
+      "wall_seconds": 1.3451808539999988
+    },
+    "benchmarks": {
+      "apt_install": {
+        "manager": "apt",
+        "update_seconds": 3.2060307429999995,
+        "seconds": 6.9577849730000025,
+        "wall_seconds": 6.957789538
+      },
+      "cpu_single": {
+        "threads": 1,
+        "events_per_second": 3329.17,
+        "wall_seconds": 15.006174323000003
+      },
+      "cpu_multi": {
+        "threads": 4,
+        "events_per_second": 13306.34,
+        "wall_seconds": 15.006241674999998,
+        "cpu_accounting": {
+          "wall_seconds": 15.006435939,
+          "steal_pct": 0.0,
+          "cpu_per_wall": 3.9942862011773785,
+          "nr_throttled": 0,
+          "throttled_ms": 0.0
+        }
+      },
+      "memory": {
+        "threads": 4,
+        "buffer": "256M",
+        "mib_per_second": 93051.12,
+        "wall_seconds": 11.566943499999994
+      },
+      "disk": {
+        "seq_write": {
+          "mb_per_second": 825.736147,
+          "iops": 786.484687,
+          "p99_latency_us": 27394.048,
+          "direct": true
+        },
+        "seq_read": {
+          "mb_per_second": 1057.863467,
+          "iops": 1007.791689,
+          "p99_latency_us": 16908.288,
+          "direct": true
+        },
+        "rand_read": {
+          "mb_per_second": 614.609155,
+          "iops": 150048.996734,
+          "p99_latency_us": 536.576,
+          "direct": true
+        },
+        "rand_write": {
+          "mb_per_second": 337.939522,
+          "iops": 82502.69982,
+          "p99_latency_us": 651.264,
+          "direct": true
+        },
+        "wall_seconds": 69.19898984999999
+      },
+      "fsync": {
+        "writes_per_second": 31968.80312,
+        "sync_mean_us": 28.693549159,
+        "sync_p99_us": 162.816,
+        "wall_seconds": 10.304258602000004
+      },
+      "download": {
+        "mb_per_second": 568.9911259427091,
+        "bytes": 1000000000,
+        "seconds": 1.7574966539999934,
+        "streams": 4,
+        "requests": 20,
+        "errors": [],
+        "cache_status": {
+          "HIT, HIT": 20
+        },
+        "warmup": {
+          "mb_per_second": 336.4347857787018,
+          "bytes": 1000000000,
+          "requests": 20,
+          "cache_status": {
+            "HIT, HIT": 19,
+            "HIT, MISS": 1
+          }
+        },
+        "wall_seconds": 4.730028838999999
+      },
+      "compile_redis": {
+        "version": "8.10.3",
+        "jobs": 4,
+        "seconds": 41.160468683999994,
+        "github_download": {
+          "mb_per_second": 8.214502,
+          "bytes": 4780701,
+          "seconds": 0.581983,
+          "connect_seconds": 0.021743,
+          "ttfb_seconds": 0.425062
+        },
+        "cpu_accounting": {
+          "wall_seconds": 41.16046974700001,
+          "steal_pct": 0.0,
+          "cpu_per_wall": 3.661935855602955,
+          "nr_throttled": 0,
+          "throttled_ms": 0.0
+        },
+        "wall_seconds": 41.91700860099999
+      },
+      "posthog_lint": {
+        "seconds": 7.57809973800002,
+        "ruff_check_seconds": 2.9994216500000164,
+        "ruff_format_seconds": 2.470553843999994,
+        "oxlint_seconds": 2.1081242440000096,
+        "setup_seconds": 13.554184367000005,
+        "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
+        "ruff": "0.15.22",
+        "oxlint": "1.78.0",
+        "wall_seconds": 22.320016729999992
+      },
+      "posthog_typecheck": {
+        "seconds": 30.700843890000016,
+        "diagnostics": 720,
+        "setup_seconds": 13.019283567999992,
+        "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
+        "ty": "0.0.82",
+        "wall_seconds": 45.011249504000006
+      },
+      "zod_test": {
+        "seconds": 53.44819501500001,
+        "tests": 8323,
+        "setup_seconds": 20.575869403000013,
+        "commit": "b500a2ee95134f81d74da7911d7378dd2853d042",
+        "nub": "0.8.3",
+        "node": "24.23.0",
+        "wall_seconds": 75.379898298
+      },
+      "cache": {
+        "size_mb": 1024,
+        "save_seconds": 4.8488450050354,
+        "restore_seconds": 4.189723014831543
+      },
+      "docker": {
+        "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
+        "cache": "flamewill",
+        "fetch_seconds": 1.002676588,
+        "build_seconds": 164.901525142,
+        "unique_edit": true,
+        "cached_seconds": 28.573410961
+      }
+    },
+    "only": null,
+    "cpu_accounting": {
+      "wall_seconds": 323.753314354,
+      "steal_pct": 0.0,
+      "cpu_per_wall": 2.1052819223179604,
+      "nr_throttled": 0,
+      "throttled_ms": 0.0
+    },
+    "timing": {
+      "queue_seconds": 28.0,
+      "job_seconds": 354.0
     }
   }
 ]
