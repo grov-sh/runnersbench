@@ -1,6 +1,6 @@
 # runnersbench
 
-> Independent, open-source benchmarks of 36 GitHub Actions runner providers (Archil, Avrea, Avrea (16 GB), Avrea (8 GB), Beam, Bitrise, Blacksmith, Buildkite, Celesto, Checklane, CircleCI, Coreload (16 GB), Coreload (8 GB), Coreload Lite, Depot, FlameWill, GitHub, Groundbox, Homemade, Instabox, Jog, Jog (Max), Latchkey, Luxor, Monk CI, Namespace, Run Cloud, RunJob, Runloft, RunsOn, StarSling, Tuist, Ubicloud, WarpBuild, WarpBuild (xfast) and boat), run side by side on 4 vCPU Linux x64 and arm64 runners and each provider's smallest Apple Silicon Mac. Results are refreshed daily; these were updated on 29 December 2026.
+> Independent, open-source benchmarks of 37 GitHub Actions runner providers (Archil, Avrea, Avrea (16 GB), Avrea (8 GB), Beam, Bitrise, Blacksmith, Buildkite, Celesto, Checklane, CircleCI, Coreload (16 GB), Coreload (8 GB), Coreload Lite, Depot, FlameWill, GitHub, Groundbox, Heaven, Homemade, Instabox, Jog, Jog (Max), Latchkey, Luxor, Monk CI, Namespace, Run Cloud, RunJob, Runloft, RunsOn, StarSling, Tuist, Ubicloud, WarpBuild, WarpBuild (xfast) and boat), run side by side on 4 vCPU Linux x64 and arm64 runners and each provider's smallest Apple Silicon Mac. Results are refreshed daily; these were updated on 30 December 2026.
 
 The headline workload is the CI total: a CI job of a Redis build with make -j, PostHog's lint (ruff and oxlint) and type check (ty), and Zod's Vitest suite run back to back, plus a cold and a cached Plausible Docker build as two more jobs. Macs skip the type check, which needs more memory than the smallest Macs have, and Docker. Its cost uses each provider's list price and billing rounding. Synthetic sysbench, fio and download-speed hardware tests are in the data but not used for rankings, because a machine can be tuned for them.
 
@@ -42,6 +42,7 @@ Compare runners on the same `platform` only. Rank by `ci_job` for speed and `ci_
 | [Groundbox](https://groundbox.dev/) | groundbox-4vcpu | $0.007 | per second | 233 | $0.0274 | 32.1 | 17.3 | 5.2 | 23.9 | 124 | 29.4 | 8.0 | 4.6 | 1.5 | 2.0 |
 | [Coreload Lite](https://coreload.com/) | coreload-lite-4vcpu-8gb | $0.001 | per second | 238 | $0.0040 | 34.3 | 25.0 | 6.3 | 30.6 | 113 | 28.6 | 9.0 | 2.7 | 3.9 | 1.8 |
 | [Namespace](https://namespace.so/) | nscloud-ubuntu-24.04-amd64-4x8 | $0.004 | per minute, rounded up after 15 s, 1 min minimum | 239 | $0.0200 | 30.2 | 19.6 | 4.8 | 26.0 | 125 | 34.6 | 5.0 | 131 | 5.0 | 4.3 |
+| [Heaven](https://heaven.dev/) | heaven-medium | $0.00054 | per second | 240 | $0.0022 | 33.2 | 17.6 | 5.1 | 24.0 | 116 | 43.6 | 37.0 | 2.5 | 34.1 | 91.9 |
 | [Checklane](https://checklane.sh/) | checklane-4vcpu-ubuntu-2404 | $0.004 | per second | 248 | $0.0167 | 33.5 | 19.8 | 5.2 | 24.0 | 142 | 26.2 | 8.0 | 3.9 | 2.3 | 1.6 |
 | [Beam](https://www.beam.cloud/) | beam-4vcpu-ubuntu-2404 | $0.006 | per second | 249 | $0.0250 | 32.8 | 19.7 | 5.0 | 26.5 | 126 | 40.9 | 10.0 | 6.1 | 11.8 | 4.4 |
 | [Depot](https://depot.dev/) | depot-ubuntu-24.04-4 | $0.012 | per second | 257 | $0.0516* | 37.5 | 22.2 | 5.8 | 28.4 | 140 | 26.5 | 3.0 | 3.4 | 2.4 | 3.6 |
@@ -109,11 +110,11 @@ On Linux x64, Coreload (16 GB) had the fastest CI total, 199 s, ahead of RunsOn 
 
 ### Which GitHub Actions runner is the cheapest?
 
-On Linux x64, Coreload Lite was the cheapest pay-as-you-go runner at $0.0040 for the CI total, against $0.1440 for GitHub. Homemade's compute cost was lower, at $0.0039, but extra costs apply: Pro is $20 a month and includes $20 of running time. Hobby is free with lower limits. On Linux arm64, FlameWill was the cheapest pay-as-you-go runner at $0.0154 for the CI total, against $0.0784 for Avrea. RunsOn's compute cost was lower, at $0.0089, but extra costs apply: Runs in your own AWS account: AWS bills the EC2 spot instance and its disk per second, at spot prices that vary. The RunsOn license is a flat yearly fee ($350 a year on Starter, free for non-commercial use), not per minute. On macOS, Groundbox was the cheapest pay-as-you-go runner at $0.0250 for the CI total, against $0.1860 for GitHub. Costs use each provider's list price and how it rounds a job's duration; providers that need a plan or charge other fees are listed but not ranked cheapest.
+On Linux x64, Heaven was the cheapest pay-as-you-go runner at $0.0022 for the CI total, against $0.1440 for GitHub. On Linux arm64, FlameWill was the cheapest pay-as-you-go runner at $0.0154 for the CI total, against $0.0784 for Avrea. RunsOn's compute cost was lower, at $0.0089, but extra costs apply: Runs in your own AWS account: AWS bills the EC2 spot instance and its disk per second, at spot prices that vary. The RunsOn license is a flat yearly fee ($350 a year on Starter, free for non-commercial use), not per minute. On macOS, Groundbox was the cheapest pay-as-you-go runner at $0.0250 for the CI total, against $0.1860 for GitHub. Costs use each provider's list price and how it rounds a job's duration; providers that need a plan or charge other fees are listed but not ranked cheapest.
 
 ### Which runner providers are compared?
 
-Linux x64: Archil, Avrea (16 GB), Avrea (8 GB), Beam, Bitrise, Blacksmith, Buildkite, Celesto, Checklane, CircleCI, Coreload (16 GB), Coreload (8 GB), Coreload Lite, Depot, GitHub, Groundbox, Homemade, Instabox, Jog, Jog (Max), Latchkey, Luxor, Monk CI, Namespace, Run Cloud, RunJob, Runloft, RunsOn, StarSling, Tuist, Ubicloud, WarpBuild, WarpBuild (xfast) and boat. Linux arm64: Avrea, Blacksmith, Depot, FlameWill, GitHub, Groundbox, RunsOn, Ubicloud and WarpBuild. macOS: Avrea, Bitrise, Blacksmith, Depot, GitHub, Groundbox, Instabox, Luxor, Tuist and WarpBuild. Linux runners are each provider's 4 vCPU size on Ubuntu 24.04; Macs are each provider's smallest Apple Silicon size on macOS 26.
+Linux x64: Archil, Avrea (16 GB), Avrea (8 GB), Beam, Bitrise, Blacksmith, Buildkite, Celesto, Checklane, CircleCI, Coreload (16 GB), Coreload (8 GB), Coreload Lite, Depot, GitHub, Groundbox, Heaven, Homemade, Instabox, Jog, Jog (Max), Latchkey, Luxor, Monk CI, Namespace, Run Cloud, RunJob, Runloft, RunsOn, StarSling, Tuist, Ubicloud, WarpBuild, WarpBuild (xfast) and boat. Linux arm64: Avrea, Blacksmith, Depot, FlameWill, GitHub, Groundbox, RunsOn, Ubicloud and WarpBuild. macOS: Avrea, Bitrise, Blacksmith, Depot, GitHub, Groundbox, Instabox, Luxor, Tuist and WarpBuild. Linux runners are each provider's 4 vCPU size on Ubuntu 24.04; Macs are each provider's smallest Apple Silicon size on macOS 26.
 
 ### How are the runners benchmarked?
 
@@ -125,7 +126,7 @@ Archil, Bitrise, Blacksmith, FlameWill, GitHub, Instabox, Latchkey, Monk CI, Nam
 
 ### Which runners are faster than GitHub's own runners?
 
-On Linux x64, GitHub's ubuntu-24.04 took 633 s. Faster: Coreload (16 GB) 3.2×, RunsOn 3.0×, Luxor 3.0×, Avrea (8 GB) 2.9×, Avrea (16 GB) 2.9×, Jog (Max) 2.8×, Coreload (8 GB) 2.7×, Tuist 2.7×, Groundbox 2.7×, Coreload Lite 2.7×, Namespace 2.7×, Checklane 2.6×, Beam 2.5×, Depot 2.5×, Blacksmith 2.3×, WarpBuild (xfast) 2.2×, boat 2.1×, Buildkite 2.0×, WarpBuild 2.0×, Jog 1.9×, Ubicloud 1.8×, Archil 1.7×, StarSling 1.6×, Monk CI 1.5×, Homemade 1.5×, Celesto 1.4× and Instabox 1.2×. Slower: Latchkey, Run Cloud, RunJob and Runloft. On Linux arm64, GitHub's ubuntu-24.04-arm took 406 s. Faster: Avrea 2.1×, Groundbox 2.0×, RunsOn 1.6×, WarpBuild 1.6×, Depot 1.4× and FlameWill 1.3×. Slower: Blacksmith and Ubicloud. On macOS, GitHub's macos-26 took 166 s. Faster: Groundbox 5.6×, Instabox 5.2×, Tuist 5.1×, Avrea 4.9×, Blacksmith 4.7×, Luxor 4.6×, WarpBuild 4.4×, Depot 4.0× and Bitrise 3.9×. Each figure is how many times faster the runner ran the CI total than GitHub's runner on the same platform.
+On Linux x64, GitHub's ubuntu-24.04 took 633 s. Faster: Coreload (16 GB) 3.2×, RunsOn 3.0×, Luxor 3.0×, Avrea (8 GB) 2.9×, Avrea (16 GB) 2.9×, Jog (Max) 2.8×, Coreload (8 GB) 2.7×, Tuist 2.7×, Groundbox 2.7×, Coreload Lite 2.7×, Namespace 2.7×, Heaven 2.6×, Checklane 2.6×, Beam 2.5×, Depot 2.5×, Blacksmith 2.3×, WarpBuild (xfast) 2.2×, boat 2.1×, Buildkite 2.0×, WarpBuild 2.0×, Jog 1.9×, Ubicloud 1.8×, Archil 1.7×, StarSling 1.6×, Monk CI 1.5×, Homemade 1.5×, Celesto 1.4× and Instabox 1.2×. Slower: Latchkey, Run Cloud, RunJob and Runloft. On Linux arm64, GitHub's ubuntu-24.04-arm took 406 s. Faster: Avrea 2.1×, Groundbox 2.0×, RunsOn 1.6×, WarpBuild 1.6×, Depot 1.4× and FlameWill 1.3×. Slower: Blacksmith and Ubicloud. On macOS, GitHub's macos-26 took 166 s. Faster: Groundbox 5.6×, Instabox 5.2×, Tuist 5.1×, Avrea 4.9×, Blacksmith 4.7×, Luxor 4.6×, WarpBuild 4.4×, Depot 4.0× and Bitrise 3.9×. Each figure is how many times faster the runner ran the CI total than GitHub's runner on the same platform.
 
 ### Is GitHub's arm64 runner faster than its x64 runner?
 
@@ -145,7 +146,7 @@ On Linux x64, Depot (3 s), GitHub (4 s) and CircleCI (5 s) started jobs soonest.
 
 ### How often are the results updated?
 
-The benchmark runs daily on GitHub Actions and the code is open source. These results were updated on 29 December 2026, covering 36 providers.
+The benchmark runs daily on GitHub Actions and the code is open source. These results were updated on 30 December 2026, covering 37 providers.
 
 ## Links
 

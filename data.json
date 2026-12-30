@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T21:48:32.418102+00:00",
- "sample_count": 157,
+ "generated_at": "2026-12-30T00:23:36.041466+00:00",
+ "sample_count": 158,
  "benchmark_versions": [
   6
  ],
@@ -16,6 +16,10 @@
   {
    "run_id": "52535707908",
    "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/52535707908"
+  },
+  {
+   "run_id": "52643935565",
+   "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/52643935565"
   }
  ],
  "metrics": [
@@ -4777,6 +4781,79 @@
    "website": "https://groundbox.dev/"
   },
   {
+   "provider": "heaven",
+   "provider_name": "Heaven",
+   "label": "heaven-medium",
+   "arch": "x64",
+   "platform": "x64",
+   "price_per_minute": 0.00054,
+   "billing": "per second",
+   "pricing_caveat": null,
+   "cpu_models": [
+    "AMD Ryzen 7 9700X 8-Core Processor"
+   ],
+   "vcpus": 4,
+   "memory_gib": 7.8,
+   "disk_gb": 53,
+   "virtualization": "kvm",
+   "location": "Gravelines, FR",
+   "coordinates": [
+    50.9865,
+    2.1281
+   ],
+   "network": "AS16276 OVH SAS",
+   "medians": {
+    "ci_job": 239.58087511000002,
+    "ci_cost": 0.002169,
+    "zod_test": 33.21954284999998,
+    "posthog_typecheck": 17.56358545200004,
+    "posthog_lint": 5.147823225000025,
+    "redis_build": 23.962450539999963,
+    "docker_build": 116.06785977000001,
+    "docker_cached": 43.619613273,
+    "queue": 37.0,
+    "apt_install": 2.507264251999999,
+    "cache_restore": 34.095643281936646,
+    "cache_save": 91.88065314292908,
+    "cpu_single": 6658.86,
+    "cpu_multi": 26338.64,
+    "memory": 25663.15,
+    "seq_read": 6671.803303,
+    "seq_write": 4855.219971,
+    "rand_read": 228680.154656,
+    "rand_write": 207705.552963,
+    "fsync": 3966.0034,
+    "download": 111.81739011314339
+   },
+   "ranges": {
+    "ci_job": null,
+    "ci_cost": null,
+    "zod_test": null,
+    "posthog_typecheck": null,
+    "posthog_lint": null,
+    "redis_build": null,
+    "docker_build": null,
+    "docker_cached": null,
+    "queue": null,
+    "apt_install": null,
+    "cache_restore": null,
+    "cache_save": null,
+    "cpu_single": null,
+    "cpu_multi": null,
+    "memory": null,
+    "seq_read": null,
+    "seq_write": null,
+    "rand_read": null,
+    "rand_write": null,
+    "fsync": null,
+    "download": null
+   },
+   "sample_count": 1,
+   "measured_at": "2026-12-30T00:17:37.951392+00:00",
+   "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/52643935565",
+   "website": "https://heaven.dev/"
+  },
+  {
    "provider": "homemade",
    "provider_name": "Homemade",
    "label": "homemade-small",
@@ -7091,6 +7168,7 @@
   "flamewill": "#97bbf5",
   "github": "#9c6b4e",
   "groundbox": "#9498a0",
+  "heaven": "#f08c00",
   "homemade": "#a9c934",
   "instabox": "#2e9fd8",
   "jog": "#1c32ff",
