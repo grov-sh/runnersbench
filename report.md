@@ -1,6 +1,6 @@
 # Runner benchmark report
 
-Benchmark version 6. 161 samples from 2 workflow run(s). Benchmark values are medians across samples, with the lowest to highest sample in brackets; the best median in each column is bold.
+Benchmark version 6. 163 samples from 3 workflow run(s). Benchmark values are medians across samples, with the lowest to highest sample in brackets; the best median in each column is bold.
 
 ## Runners
 
@@ -12,6 +12,7 @@ Benchmark version 6. 161 samples from 2 workflow run(s). Benchmark values are me
 | flamewill | `flamewill-4vcpu-16gb-ubuntu-2404` | Neoverse-V2 | 4 | 30.8 | 879 | – | Stockholm, SE | AS16509 Amazon.com, Inc. | 3 |
 | github | `ubuntu-24.04-arm` | Neoverse-N2<br>Neoverse-V3 | 4 | 15.6 | 155 | microsoft | Des Moines, US | AS8075 Microsoft Corporation | 3 |
 | groundbox | `groundbox-4vcpu-arm` | Neoverse-V2 | 4 | 15.6 | 77 | google | North Charleston, US | AS396982 Google LLC | 3 |
+| grov | `grov-linux-arm64-4vcpu` | Neoverse-N3 | 4 | 7.8 | 34 | – | Council Bluffs, US | AS396982 Google LLC | 1 |
 | runson | `runs-on/fleet=ubuntu-arm64/env=bench` | Neoverse-V3 | 4 | 15.3 | 15 | amazon | Ashburn, US | AS14618 Amazon.com, Inc. | 3 |
 | ubicloud | `ubicloud-standard-4-arm` | Neoverse-N1 | 4 | 11.6 | 155 | – | Falkenstein, DE | AS24940 Hetzner Online GmbH | 3 |
 | warpbuild | `warp-ubuntu-2404-arm64-4x` | Neoverse-V3 | 4 | 15.3 | 155 | amazon | Ashburn, US | AS14618 Amazon.com, Inc. | 3 |
@@ -21,6 +22,7 @@ Benchmark version 6. 161 samples from 2 workflow run(s). Benchmark values are me
 | depot | `depot-macos-26` | Apple M4 (Virtual) | 8 | 20.0 | 424 | apple | Ashburn, US | AS14618 Amazon.com, Inc. | 3 |
 | github | `macos-26` | Apple M1 (Virtual) | 3 | 7.0 | 343 | apple | San Jose, US | AS8075 Microsoft Corporation | 2 |
 | groundbox | `groundbox-macos` | Apple M6 (Virtual) | 12 | 12.0 | 139 | apple | Hillsboro, US | AS16276 OVH SAS | 3 |
+| grov | `grov-macos` | Neoverse-N3 | 6 | 15.6 | 34 | – | Council Bluffs, US | AS396982 Google LLC | 1 |
 | instabox | `instabox-macos` | Apple M6 (Virtual) | 6 | 8.0 | 193 | apple | St. Louis, US | AS30083 velia.net | 3 |
 | luxor | `luxor-macos-26-small` | Apple M5 Pro (Virtual) | 9 | 19.0 | 499 | apple | Seattle, US | AS19538 Luxor | 3 |
 | tuist | `tuist-macos` | Apple M5 Pro (Virtual) | 9 | 24.0 | 284 | apple | Berlin, DE | AS218377 Tuist GmbH | 3 |
@@ -71,6 +73,7 @@ Benchmark version 6. 161 samples from 2 workflow run(s). Benchmark values are me
 | flamewill | `flamewill-4vcpu-16gb-ubuntu-2404` | 326 (323 to 329) | $0.0154 | 51.5 (51.5 to 53.4) | 29.5 (29.5 to 30.7) | 7.6 (7.5 to 7.6) | 40.8 (40.7 to 41.2) | 165 (165 to 171) | 28.6 (28.6 to 28.8) | 30.0 (28.0 to 30.0) | 7.0 (5.2 to 7.6) | 4.2 (4.2 to 4.3) | 4.7 (4.4 to 4.8) | 3,332 (3,329 to 3,332) | 13,292 (13,276 to 13,306) | 86,191 (84,634 to 93,051) | 1,058 (1,058 to 1,058) | 826 (826 to 826) | 153,770 (150,049 to 157,914) | 82,502 (82,502 to 82,503) | 28,768 (23,929 to 31,969) | 603 (569 to 645) |
 | github | `ubuntu-24.04-arm` | 402 (351 to 559) | $0.0640 ($0.0560 to $0.0880)\* | 62.0 (38.6 to 65.7) | 36.9 (22.8 to 39.8) | 9.2 (6.1 to 9.4) | 44.2 (35.8 to 51.6) | 197 (191 to 200) | 55.9 (52.0 to 194) | 7.0 | 23.7 (19.9 to 25.4) | 7.5 (5.6 to 8.4) | 5.5 (5.1 to 6.1) | 3,953 (3,912 to 3,957) | 15,732 (15,596 to 15,744) | 107,179 (86,327 to 145,189) | 413 (413 to 414) | 329 (325 to 351) | 19,584 (19,580 to 19,594) | 19,593 (19,564 to 19,611) | 4,335 (2,786 to 4,884) | 769 (482 to 841) |
 | groundbox | `groundbox-4vcpu-arm` | 338 (327 to 350) | $0.0340 ($0.0329 to $0.0351) | 52.5 (51.5 to 53.0) | 29.9 (29.2 to 30.8) | 7.4 (7.4 to 7.7) | 39.3 (38.9 to 39.3) | 162 (151 to 172) | 47.1 (46.2 to 48.1) | 50.0 (47.0 to 52.0) | 20.4 (19.0 to 21.3) | 7.8 (7.6 to 8.6) | 4.7 (4.0 to 5.6) | 3,563 (3,562 to 3,567) | 14,227 (14,225 to 14,231) | 106,133 (106,010 to 106,977) | 264 (264 to 264) | 264 | 3,448 (3,446 to 3,448) | 3,448 (3,447 to 3,448) | 772 (743 to 791) | 634 (575 to 645) |
+| grov | `grov-linux-arm64-4vcpu` | – | – | 63.9 | 33.3 | 8.8 | 40.4 | – | – | 1,693 | 17.3 | 33.0 | 33.5 | 4,002 | 15,923 | 115,706 | 6,822 | 4,590 | 294,995 | 25,783 | 5,790 | 33.5 |
 | runson | `runs-on/fleet=ubuntu-arm64/env=bench` | 244 (240 to 246) | $0.0088 ($0.0087 to $0.0089)\* | 37.8 (37.1 to 38.1) | 20.1 (19.3 to 23.0) | 5.5 (5.4 to 5.5) | 32.2 (31.7 to 32.2) | 121 (120 to 122) | 26.0 (25.6 to 26.1) | 19.0 (15.0 to 20.0) | 6.0 (4.5 to 6.5) | 1.6 (1.6 to 1.7) | 2.1 (2.1 to 2.7) | 3,767 (3,766 to 3,782) | 15,054 (15,040 to 15,067) | 76,092 (75,632 to 120,668) | 15,479 (15,395 to 16,116) | 8,850 (8,647 to 10,102) | 655,032 (650,016 to 656,734) | 622,686 (622,609 to 630,013) | 885,098 (883,925 to 889,191) | 939 (887 to 958) |
 | ubicloud | `ubicloud-standard-4-arm` | 713 (662 to 725) | $0.0325 | 102 (99.8 to 128) | 62.9 (56.0 to 64.6) | 14.7 (14.2 to 17.9) | 67.1 (65.7 to 79.0) | 349 (341 to 415) | 74.8 (72.1 to 76.3) | 23.0 (20.0 to 47.0) | 27.3 (25.4 to 31.9) | 11.5 (10.2 to 12.7) | 10.7 (10.0 to 11.0) | 3,342 (3,338 to 3,345) | 13,109 (12,995 to 13,290) | 58,241 (55,084 to 59,459) | 1,010 (948 to 1,042) | 940 (884 to 1,006) | 102,323 (97,914 to 104,470) | 77,482 (73,501 to 87,995) | 3,486 (2,661 to 4,325) | 187 (132 to 212) |
 | warpbuild | `warp-ubuntu-2404-arm64-4x` | 253 (246 to 260) | $0.0360 | 38.9 (37.9 to 39.3) | 20.2 (19.6 to 24.5) | 5.5 (5.5 to 5.6) | 30.0 (29.2 to 30.7) | 124 (120 to 127) | 33.3 (32.6 to 34.0) | 8.0 (7.0 to 20.0) | 17.1 (16.7 to 17.9) | 3.8 (3.8 to 4.4) | 2.5 (2.4 to 2.6) | 4,028 (4,026 to 4,032) | 16,046 (16,017 to 16,064) | 115,274 (114,784 to 119,393) | 315 (315 to 315) | 315 (315 to 315) | 4,198 (4,196 to 4,198) | 4,198 (4,198 to 4,198) | 521 (520 to 521) | 822 (760 to 842) |
@@ -80,6 +83,7 @@ Benchmark version 6. 161 samples from 2 workflow run(s). Benchmark values are me
 | depot | `depot-macos-26` | 40.3 (38.6 to 41.0) | $0.0547 ($0.0520 to $0.0547)\* | 20.5 (20.0 to 21.0) | – | 3.6 (3.6 to 3.7) | 15.7 (15.0 to 17.0) | – | – | 7.0 (7.0 to 8.0) | 13.0 (12.3 to 15.2) | 4.0 (3.7 to 4.1) | 4.5 (4.4 to 4.7) | – | – | 66,754 (57,727 to 70,357) | 16,022 (15,012 to 18,544) | 8,184 (3,859 to 14,046) | 97,396 (96,957 to 98,018) | 35,837 (32,628 to 44,256) | – | 515 (497 to 526) |
 | github | `macos-26` | 169 (160 to 177) | $0.1860 | 102 (95.5 to 109) | – | 22.0 (18.8 to 25.2) | 44.5 (43.0 to 46.0) | – | – | 310 (8.0 to 611) | 10.2 (10.1 to 10.3) | 21.8 (21.5 to 22.0) | 13.2 (11.9 to 14.4) | – | – | 40,753 (39,911 to 41,594) | 5,645 (5,480 to 5,811) | 4,730 (4,102 to 5,357) | 30,695 (27,206 to 34,183) | 14,825 (13,937 to 15,713) | – | 161 (135 to 186) |
 | groundbox | `groundbox-macos` | **28.5 (28.4 to 29.1)** | $0.0242 ($0.0242 to $0.0250) | **13.8 (13.8 to 14.0)** | – | **2.3 (2.3 to 2.4)** | 12.4 (12.2 to 12.9) | – | – | 68.0 (29.0 to 96.0) | 6.5 (6.1 to 7.2) | 3.2 (2.9 to 3.4) | 4.6 (4.3 to 5.7) | – | – | 107,727 (107,004 to 108,073) | 14,027 (13,965 to 14,410) | 12,433 (12,174 to 13,217) | 112,550 (110,865 to 114,203) | 62,011 (27,847 to 63,869) | – | 31.9 (5.7 to 45.4) |
+| grov | `grov-macos` | 86.1 | $0.0290 | 46.6 | 24.7 | 6.6 | 32.9 | – | – | 1,327 | 16.5 | 33.3 | 31.6 | 4,013 | 23,959 | 170,915 | 6,475 | 3,226 | 294,113 | 215,100 | 5,766 | 32.8 |
 | instabox | `instabox-macos` | 32.2 (32.2 to 33.5) | $0.0400\* | 16.5 (16.4 to 17.1) | – | 3.7 (3.5 to 4.3) | **12.2 (12.1 to 12.3)** | – | – | 8.0 (8.0 to 9.0) | 3.5 (3.4 to 3.5) | 17.8 (17.5 to 23.0) | 11.5 (11.1 to 11.6) | – | – | 120,641 (116,276 to 122,899) | 5,676 (5,393 to 5,747) | 6,256 (5,476 to 6,283) | 14,202 (14,202 to 17,868) | 8,996 (8,828 to 9,267) | – | 116 (115 to 116) |
 | luxor | `luxor-macos-26-small` | 37.6 (30.8 to 38.4) | $0.0507 ($0.0413 to $0.0520) | 19.8 (15.4 to 20.4) | – | 3.0 (2.7 to 3.1) | 14.8 (12.7 to 14.9) | – | – | 14.0 (13.0 to 15.0) | 4.4 (4.3 to 4.6) | 3.1 (3.0 to 3.2) | 3.0 (2.9 to 3.1) | – | – | 105,389 (104,526 to 214,588) | 11,384 (11,246 to 13,971) | 11,225 (11,090 to 15,120) | 71,044 (70,698 to 100,170) | 44,486 (43,571 to 64,569) | – | 490 (457 to 698) |
 | tuist | `tuist-macos` | 36.8 (35.4 to 47.5) | $0.0308 ($0.0300 to $0.0400) | 19.2 (18.1 to 24.9) | – | 3.0 (2.8 to 3.1) | 14.8 (14.2 to 19.6) | – | – | 47.0 (20.0 to 50.0) | 3.3 (3.1 to 4.1) | 17.1 (17.0 to 20.5) | 10.5 (10.4 to 30.6) | – | – | 211,370 (164,051 to 218,044) | 22,652 (18,352 to 24,287) | **21,147 (12,300 to 21,192)** | 89,766 (87,245 to 91,274) | 44,662 (24,550 to 51,205) | – | 556 (482 to 589) |
@@ -158,3 +162,4 @@ Benchmark version 6. 161 samples from 2 workflow run(s). Benchmark values are me
 - `warp-ubuntu-2404-arm64-4x` docker: the cold build job didn't finish
 - `coreload-fast-4core-4thread-16gb` docker: the cached build didn't reuse the Elixir dependencies layer
 - `coreload-fast-4core-4thread-16gb` cache: cache-hit='', restored 0 bytes
+- `grov-linux-arm64-4vcpu` docker: the cold build job didn't finish

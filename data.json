@@ -1,10 +1,14 @@
 {
- "generated_at": "2026-12-30T14:02:20.442310+00:00",
- "sample_count": 161,
+ "generated_at": "2026-12-31T02:38:06.949059+00:00",
+ "sample_count": 163,
  "benchmark_versions": [
   6
  ],
  "runs": [
+  {
+   "run_id": "52882426923",
+   "url": "https://github.com/grov-sh/runnersbench/actions/runs/52882426923"
+  },
   {
    "run_id": "50337480518",
    "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/50337480518"
@@ -960,6 +964,79 @@
    "measured_at": "2026-12-30T13:09:42.226452+00:00",
    "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/52756465299",
    "website": "https://groundbox.dev/"
+  },
+  {
+   "provider": "grov",
+   "provider_name": "grov",
+   "label": "grov-linux-arm64-4vcpu",
+   "arch": "arm64",
+   "platform": "arm64",
+   "price_per_minute": 0.0045,
+   "billing": "per second",
+   "pricing_caveat": null,
+   "cpu_models": [
+    "Neoverse-N3"
+   ],
+   "vcpus": 4,
+   "memory_gib": 7.8,
+   "disk_gb": 34,
+   "virtualization": null,
+   "location": "Council Bluffs, US",
+   "coordinates": [
+    41.2619,
+    -95.8608
+   ],
+   "network": "AS396982 Google LLC",
+   "medians": {
+    "ci_job": null,
+    "ci_cost": null,
+    "zod_test": 63.85059433999999,
+    "posthog_typecheck": 33.27685944000001,
+    "posthog_lint": 8.798227499999996,
+    "redis_build": 40.40994140000004,
+    "docker_build": null,
+    "docker_cached": null,
+    "queue": 1693.0,
+    "apt_install": 17.32315464,
+    "cache_restore": 33.035698890686035,
+    "cache_save": 33.48323106765747,
+    "cpu_single": 4002.12,
+    "cpu_multi": 15923.04,
+    "memory": 115706.09,
+    "seq_read": 6821.719688,
+    "seq_write": 4590.193512,
+    "rand_read": 294994.60036,
+    "rand_write": 25783.472863,
+    "fsync": 5790.220978,
+    "download": 33.48532940955971
+   },
+   "ranges": {
+    "ci_job": null,
+    "ci_cost": null,
+    "zod_test": null,
+    "posthog_typecheck": null,
+    "posthog_lint": null,
+    "redis_build": null,
+    "docker_build": null,
+    "docker_cached": null,
+    "queue": null,
+    "apt_install": null,
+    "cache_restore": null,
+    "cache_save": null,
+    "cpu_single": null,
+    "cpu_multi": null,
+    "memory": null,
+    "seq_read": null,
+    "seq_write": null,
+    "rand_read": null,
+    "rand_write": null,
+    "fsync": null,
+    "download": null
+   },
+   "sample_count": 1,
+   "measured_at": "2026-12-31T02:26:21.713927+00:00",
+   "run_url": "https://github.com/grov-sh/runnersbench/actions/runs/52882426923",
+   "website": "https://grov.sh/"
   },
   {
    "provider": "runson",
@@ -2077,6 +2154,79 @@
    "measured_at": "2026-12-30T13:10:27.342982+00:00",
    "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/52756465299",
    "website": "https://groundbox.dev/"
+  },
+  {
+   "provider": "grov",
+   "provider_name": "grov",
+   "label": "grov-macos",
+   "arch": "arm64",
+   "platform": "macos",
+   "price_per_minute": 0.02,
+   "billing": "per second",
+   "pricing_caveat": null,
+   "cpu_models": [
+    "Neoverse-N3"
+   ],
+   "vcpus": 6,
+   "memory_gib": 15.6,
+   "disk_gb": 34,
+   "virtualization": null,
+   "location": "Council Bluffs, US",
+   "coordinates": [
+    41.2619,
+    -95.8608
+   ],
+   "network": "AS396982 Google LLC",
+   "medians": {
+    "ci_job": 86.11012873999996,
+    "ci_cost": 0.029,
+    "zod_test": 46.62219056999999,
+    "posthog_typecheck": 24.73308356000001,
+    "posthog_lint": 6.582783699999993,
+    "redis_build": 32.905154469999985,
+    "docker_build": null,
+    "docker_cached": null,
+    "queue": 1327.0,
+    "apt_install": 16.497678210000004,
+    "cache_restore": 33.2816424369812,
+    "cache_save": 31.557164430618286,
+    "cpu_single": 4013.39,
+    "cpu_multi": 23958.98,
+    "memory": 170915.03,
+    "seq_read": 6474.932336,
+    "seq_write": 3226.178005,
+    "rand_read": 294113.392441,
+    "rand_write": 215100.126658,
+    "fsync": 5765.523448,
+    "download": 32.78518807103934
+   },
+   "ranges": {
+    "ci_job": null,
+    "ci_cost": null,
+    "zod_test": null,
+    "posthog_typecheck": null,
+    "posthog_lint": null,
+    "redis_build": null,
+    "docker_build": null,
+    "docker_cached": null,
+    "queue": null,
+    "apt_install": null,
+    "cache_restore": null,
+    "cache_save": null,
+    "cpu_single": null,
+    "cpu_multi": null,
+    "memory": null,
+    "seq_read": null,
+    "seq_write": null,
+    "rand_read": null,
+    "rand_write": null,
+    "fsync": null,
+    "download": null
+   },
+   "sample_count": 1,
+   "measured_at": "2026-12-31T02:20:13.938188+00:00",
+   "run_url": "https://github.com/grov-sh/runnersbench/actions/runs/52882426923",
+   "website": "https://grov.sh/"
   },
   {
    "provider": "instabox",
@@ -7310,6 +7460,7 @@
   "flamewill": "#97bbf5",
   "github": "#9c6b4e",
   "groundbox": "#9498a0",
+  "grov": "#64748b",
   "heaven": "#f08c00",
   "homemade": "#a9c934",
   "instabox": "#2e9fd8",
@@ -7417,6 +7568,12 @@
    "run_id": "52756465299",
    "benchmark": "cache",
    "error": "cache-hit='', restored 0 bytes"
+  },
+  {
+   "label": "grov-linux-arm64-4vcpu",
+   "run_id": "52882426923",
+   "benchmark": "docker",
+   "error": "the cold build job didn't finish"
   }
  ],
  "compliance": {
