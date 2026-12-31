@@ -26,9 +26,6 @@ on:
           download, compile_redis, posthog_lint, posthog_typecheck, zod_test, cache, docker. Leave blank to run everything.
         required: false
         default: ""
-  schedule:
-    # Re-runs every runner, so the History chart gets a point a day.
-    - cron: "41 5 * * *"
 
 permissions:
   contents: read

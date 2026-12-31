@@ -40,6 +40,7 @@
     "flamewill": "https://flamewill.com/",
     "github": "https://github.com/features/actions",
     "groundbox": "https://groundbox.dev/",
+    "grov": "https://grov.sh/",
     "heaven": "https://heaven.dev/",
     "homemade": "https://homemade.dev/",
     "incredibuild": "https://www.incredibuild.com/",
@@ -786,6 +787,40 @@
       "enabled": true,
       "notes": "coreload.com. Ubuntu 24.04, 4 vCPU on 1 dedicated AMD Zen 5 core, which can burst onto idle cores in the host, 8 GB (7 GiB usable), 100 GB NVMe, a fresh KVM microVM per job. Billed per second, no plan or seat fee.",
       "pricing_source": "https://coreload.com/pricing/"
+    },
+    {
+      "provider": "grov",
+      "name": "grov",
+      "label": "grov-linux-arm64-4vcpu",
+      "arch": "arm64",
+      "price_per_minute": 0.0045,
+      "billing": {"increment_seconds": 1},
+      "enabled": true,
+      "notes": "grov.sh. Ubuntu 24.04, 4 vCPU, 16 GiB, ephemeral VM per job, billed per active millisecond.",
+      "pricing_source": "https://grov.sh/pricing"
+    },
+    {
+      "provider": "grov",
+      "name": "grov",
+      "label": "grov-linux-x64-4vcpu",
+      "arch": "x64",
+      "price_per_minute": 0.0062,
+      "billing": {"increment_seconds": 1},
+      "enabled": true,
+      "notes": "grov.sh. Ubuntu 24.04, 4 vCPU, 16 GiB, ephemeral VM per job, billed per active millisecond.",
+      "pricing_source": "https://grov.sh/pricing"
+    },
+    {
+      "provider": "grov",
+      "name": "grov",
+      "label": "grov-macos",
+      "arch": "arm64",
+      "os": "macos",
+      "price_per_minute": 0.02,
+      "billing": {"increment_seconds": 1},
+      "enabled": true,
+      "notes": "grov.sh. 6 vCPU, 16 GiB, macOS ARM64, ephemeral VM per job, billed per active millisecond ($0.01/min annual beta lock, $0.02/min standard).",
+      "pricing_source": "https://grov.sh/pricing"
     }
   ]
 }
