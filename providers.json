@@ -816,10 +816,10 @@
       "label": "grov-macos",
       "arch": "arm64",
       "os": "macos",
-      "price_per_minute": 0.02,
+      "price_per_minute": 0.01,
       "billing": {"increment_seconds": 1},
       "enabled": true,
-      "notes": "grov.sh. 6 vCPU, 16 GiB, macOS ARM64, ephemeral VM per job, billed per active millisecond ($0.01/min annual beta lock, $0.02/min standard).",
+      "notes": "grov.sh. 6 vCPU, 16 GiB, macOS ARM64, ephemeral VM per job, billed per active millisecond ($0.01/min standard).",
       "pricing_source": "https://grov.sh/pricing"
     }
   ]
