@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T09:48:27.204854+00:00",
- "sample_count": 170,
+ "generated_at": "2027-01-01T03:05:54.660764+00:00",
+ "sample_count": 169,
  "benchmark_versions": [
   6
  ],
  "runs": [
   {
-   "run_id": "52937635261",
-   "url": "https://github.com/grov-sh/runnersbench/actions/runs/52937635261"
+   "run_id": "53072456726",
+   "url": "https://github.com/grov-sh/runnersbench/actions/runs/53072456726"
   },
   {
    "run_id": "50337480518",
@@ -981,124 +981,124 @@
    "memory_gib": 7.8,
    "disk_gb": 34,
    "virtualization": null,
-   "location": "Columbus, US",
+   "location": "Council Bluffs, US",
    "coordinates": [
-    39.9612,
-    -82.9988
+    41.2619,
+    -95.8608
    ],
    "network": "AS396982 Google LLC",
    "medians": {
-    "ci_job": 432.7257854900001,
-    "ci_cost": 0.032624999999999994,
-    "zod_test": 68.09810356999998,
-    "posthog_typecheck": 36.92140632000002,
-    "posthog_lint": 8.960502399999996,
-    "redis_build": 42.75735900000001,
-    "docker_build": 219.75614477,
-    "docker_cached": 60.09280908000001,
-    "queue": 68.0,
-    "apt_install": 14.206796670000003,
-    "cache_restore": 32.73272705078125,
-    "cache_save": 31.69406485557556,
-    "cpu_single": 4023.28,
-    "cpu_multi": 15955.51,
-    "memory": 114950.44,
-    "seq_read": 6518.75697,
-    "seq_write": 5620.981705,
-    "rand_read": 290556.896207,
-    "rand_write": 24336.617633,
-    "fsync": 5950.70493,
-    "download": 32.65658218728963
+    "ci_job": 435.62711762000004,
+    "ci_cost": 0.032775,
+    "zod_test": 66.56613347000001,
+    "posthog_typecheck": 36.98801385999997,
+    "posthog_lint": 9.050522390000026,
+    "redis_build": 42.74590374999997,
+    "docker_build": 223.53886601,
+    "docker_cached": 55.90019393,
+    "queue": 2209.0,
+    "apt_install": 16.672642330000002,
+    "cache_restore": 33.300315618515015,
+    "cache_save": 35.5812566280365,
+    "cpu_single": 4005.42,
+    "cpu_multi": 15955.12,
+    "memory": 89586.79,
+    "seq_read": 6357.437585,
+    "seq_write": 1483.706031,
+    "rand_read": 280229.518032,
+    "rand_write": 26193.130481,
+    "fsync": 5720.227977,
+    "download": 32.75079089845029
    },
    "ranges": {
     "ci_job": [
-     430.87092484,
-     439.5697983
+     434.66927451000004,
+     447.5104752599999
     ],
     "ci_cost": [
-     0.0324,
-     0.03315
+     0.03269999999999999,
+     0.033675
     ],
     "zod_test": [
-     66.76314808000001,
-     68.36757587
+     65.93554763999998,
+     66.87992133
     ],
     "posthog_typecheck": [
-     36.02394548000001,
-     37.22612667999999
+     36.65755336000001,
+     38.234974480000005
     ],
     "posthog_lint": [
-     8.957679960000064,
-     9.008905330000005
+     8.90705607000001,
+     9.064810169999987
     ],
     "redis_build": [
-     42.670222740000014,
-     43.32060576000001
+     42.27167270000001,
+     43.26523205000001
     ],
     "docker_build": [
-     218.16895592999998,
-     222.12796824
+     223.43329911,
+     229.55420539
     ],
     "docker_cached": [
-     53.80321612,
-     60.1418333
+     55.590967230000004,
+     63.22199445
     ],
     "queue": [
-     68.0,
-     68.0
+     2209.0,
+     2209.0
     ],
     "apt_install": [
-     13.81219111,
-     14.620137990000003
+     15.275079210000001,
+     16.837375129999998
     ],
     "cache_restore": [
-     32.631970167160034,
-     32.81462216377258
+     33.17632269859314,
+     33.325559854507446
     ],
     "cache_save": [
-     31.60084891319275,
-     33.629151821136475
+     34.94535565376282,
+     37.8696403503418
     ],
     "cpu_single": [
-     4006.98,
-     4024.45
+     4001.76,
+     4021.69
     ],
     "cpu_multi": [
-     15907.42,
-     15959.58
+     15936.07,
+     15963.93
     ],
     "memory": [
-     112302.12,
-     114951.08
+     86518.94,
+     92931.29
     ],
     "seq_read": [
-     6301.031717,
-     6628.772876
+     5787.088287,
+     6416.779074
     ],
     "seq_write": [
-     3770.944025,
-     6249.448655
+     942.970565,
+     1593.902619
     ],
     "rand_read": [
-     286079.528031,
-     296179.988001
+     274800.746617,
+     301784.814346
     ],
     "rand_write": [
-     16348.191813,
-     31596.974759
+     21400.024266,
+     39887.340844
     ],
     "fsync": [
-     5518.648135,
-     6050.694931
+     2968.40316,
+     6024.89751
     ],
     "download": [
-     32.59200148367292,
-     32.65840196253397
+     32.644974787115174,
+     32.823535117811076
     ]
    },
    "sample_count": 3,
-   "measured_at": "2026-12-31T09:16:06.303977+00:00",
-   "run_url": "https://github.com/grov-sh/runnersbench/actions/runs/52937635261",
+   "measured_at": "2027-01-01T02:35:21.285853+00:00",
+   "run_url": "https://github.com/grov-sh/runnersbench/actions/runs/53072456726",
    "website": "https://grov.sh/"
   },
   {
@@ -2234,118 +2234,118 @@
    "memory_gib": 15.6,
    "disk_gb": 34,
    "virtualization": null,
-   "location": "Columbus, US",
+   "location": "Council Bluffs, US",
    "coordinates": [
-    39.9612,
-    -82.9988
+    41.2619,
+    -95.8608
    ],
    "network": "AS396982 Google LLC",
    "medians": {
-    "ci_job": 86.56398690999995,
-    "ci_cost": 0.0145,
-    "zod_test": 47.08729212000003,
-    "posthog_typecheck": 28.503542919999973,
-    "posthog_lint": 6.784674359999997,
-    "redis_build": 32.67056152000001,
+    "ci_job": 82.24954373000003,
+    "ci_cost": 0.013833333333333335,
+    "zod_test": 44.53225587999998,
+    "posthog_typecheck": 25.016397170000005,
+    "posthog_lint": 6.368982450000033,
+    "redis_build": 31.60691865000001,
     "docker_build": null,
     "docker_cached": null,
-    "queue": 130.0,
-    "apt_install": 15.421116190000006,
-    "cache_restore": 32.16953086853027,
-    "cache_save": 31.162344932556152,
-    "cpu_single": 4012.82,
-    "cpu_multi": 23913.9,
-    "memory": 151732.92,
-    "seq_read": 7593.963249,
-    "seq_write": 3962.38991,
-    "rand_read": 294347.443504,
-    "rand_write": 169618.958736,
-    "fsync": 6168.483152,
-    "download": 32.608748252541055
+    "queue": 2209.0,
+    "apt_install": 15.865142240000011,
+    "cache_restore": 33.13165736198425,
+    "cache_save": 33.96739673614502,
+    "cpu_single": 4011.59,
+    "cpu_multi": 23943.73,
+    "memory": 172484.98,
+    "seq_read": 6733.826184,
+    "seq_write": 5191.643001,
+    "rand_read": 287829.611359,
+    "rand_write": 197800.346644,
+    "fsync": 6218.378162,
+    "download": 32.597828657826135
    },
    "ranges": {
     "ci_job": [
-     86.13101606000001,
-     86.99796651
+     81.65468138000006,
+     85.62105528000001
     ],
     "ci_cost": [
-     0.0145,
-     0.0145
+     0.013666666666666667,
+     0.014333333333333333
     ],
     "zod_test": [
-     46.675780180000004,
-     47.8414894
+     43.67878028000001,
+     46.00363555000001
     ],
     "posthog_typecheck": [
-     24.11728101,
-     28.884334969999998
+     23.028044359999967,
+     25.85398778000001
     ],
     "posthog_lint": [
-     6.592540369999938,
-     6.91253893999999
+     6.368378230000019,
+     6.419352109999977
     ],
     "redis_build": [
-     32.129957140000016,
-     32.99813544999998
+     31.34890962000003,
+     33.19806762000002
     ],
     "docker_build": null,
     "docker_cached": null,
     "queue": [
-     130.0,
-     130.0
+     335.0,
+     2223.0
     ],
     "apt_install": [
-     15.353738409999991,
-     15.735190889999998
+     14.394586779999997,
+     17.23016045
     ],
     "cache_restore": [
-     31.93646788597107,
-     32.28668236732483
+     33.07939434051514,
+     33.18392038345337
     ],
     "cache_save": [
-     31.02287268638611,
-     31.934690952301025
+     32.498995780944824,
+     38.61259365081787
     ],
     "cpu_single": [
-     4010.18,
-     4016.62
+     4002.1,
+     4017.79
     ],
     "cpu_multi": [
-     23905.67,
-     23942.2
+     23930.41,
+     23985.92
     ],
     "memory": [
-     147277.06,
-     153480.01
+     114500.82,
+     172668.2
     ],
     "seq_read": [
-     6138.933312,
-     8549.787593
+     6596.501374,
+     6878.230798
     ],
     "seq_write": [
-     3694.476957,
-     4056.548664
+     3102.261537,
+     5747.560935
     ],
     "rand_read": [
-     285419.30538,
-     300076.928205
+     285583.561096,
+     299687.887474
     ],
     "rand_write": [
-     159099.59336,
-     234448.10346
+     178648.356776,
+     231528.564762
     ],
     "fsync": [
-     5995.10049,
-     6392.760724
+     6098.990101,
+     9824.717528
     ],
     "download": [
-     32.51124136675346,
-     32.66251947732923
+     32.340879470972084,
+     32.874734787108004
     ]
    },
    "sample_count": 3,
-   "measured_at": "2026-12-31T09:17:10.622610+00:00",
-   "run_url": "https://github.com/grov-sh/runnersbench/actions/runs/52937635261",
+   "measured_at": "2027-01-01T02:35:29.369060+00:00",
+   "run_url": "https://github.com/grov-sh/runnersbench/actions/runs/53072456726",
    "website": "https://grov.sh/"
   },
   {
@@ -5131,112 +5131,109 @@
    "memory_gib": 7.8,
    "disk_gb": 34,
    "virtualization": "kvm + container",
-   "location": "Brussels, BE",
+   "location": "Council Bluffs, US",
    "coordinates": [
-    50.8505,
-    4.3488
+    41.2619,
+    -95.8608
    ],
    "network": "AS396982 Google LLC",
    "medians": {
     "ci_job": null,
     "ci_cost": null,
-    "zod_test": 272.426493122,
-    "posthog_typecheck": 184.50962250799995,
-    "posthog_lint": 30.12369008600001,
-    "redis_build": 54.86429533299997,
+    "zod_test": 249.88060651600006,
+    "posthog_typecheck": 161.770466409,
+    "posthog_lint": 38.47979841900002,
+    "redis_build": 70.8201999435,
     "docker_build": null,
     "docker_cached": null,
-    "queue": 94.0,
-    "apt_install": 7.675553022999992,
-    "cache_restore": 41.0793194770813,
-    "cache_save": 43.28119611740112,
-    "cpu_single": 3516.26,
-    "cpu_multi": 13650.19,
-    "memory": 931.66,
-    "seq_read": 3487.23862,
-    "seq_write": 2550.216233,
-    "rand_read": 201167.788814,
-    "rand_write": 99511.489699,
-    "fsync": 1710.928907,
-    "download": 32.934113426104055
+    "queue": 1254.0,
+    "apt_install": 11.873975878500005,
+    "cache_restore": 44.9872031211853,
+    "cache_save": 42.16321861743927,
+    "cpu_single": 3287.87,
+    "cpu_multi": 13013.31,
+    "memory": 732.7149999999999,
+    "seq_read": 3306.124927,
+    "seq_write": 1541.148542,
+    "rand_read": 159524.4317045,
+    "rand_write": 77268.019258,
+    "fsync": 1411.2088795,
+    "download": 26.435953724018496
    },
    "ranges": {
     "ci_job": null,
     "ci_cost": null,
-    "zod_test": [
-     269.11014851699997,
-     275.74283772700005
-    ],
+    "zod_test": null,
     "posthog_typecheck": [
-     164.26243076100002,
-     184.628844281
+     132.06233434900003,
+     191.47859846899996
     ],
     "posthog_lint": [
-     26.40428396799996,
-     31.185889782999993
+     38.33424768499998,
+     38.62534915300006
     ],
     "redis_build": [
-     52.90769250699998,
-     54.97138262599998
+     68.536516296,
+     73.103883591
     ],
     "docker_build": null,
     "docker_cached": null,
     "queue": [
-     73.0,
-     95.0
+     294.0,
+     2214.0
     ],
     "apt_install": [
-     7.671589315999995,
-     7.768468936000005
+     10.22638587900002,
+     13.52156587799999
     ],
     "cache_restore": [
-     40.76739549636841,
-     41.61943221092224
+     44.24985146522522,
+     45.724554777145386
     ],
     "cache_save": [
-     43.13981294631958,
-     44.789867639541626
+     40.44801044464111,
+     43.87842679023743
     ],
     "cpu_single": [
-     3444.0,
-     3538.62
+     3260.8,
+     3314.94
     ],
     "cpu_multi": [
-     13595.74,
-     13834.48
+     12892.91,
+     13133.71
     ],
     "memory": [
-     907.41,
-     1201.84
+     664.26,
+     801.17
     ],
     "seq_read": [
-     3002.571967,
-     4244.142989
+     2832.385365,
+     3779.864489
     ],
     "seq_write": [
-     1368.698522,
-     3168.579339
+     1501.570337,
+     1580.726747
     ],
     "rand_read": [
-     200078.59476,
-     226231.517899
+     156977.534831,
+     162071.328578
     ],
     "rand_write": [
-     91996.40024,
-     136977.934804
+     66373.708419,
+     88162.330097
     ],
     "fsync": [
-     1283.871613,
-     1729.527047
+     1257.674233,
+     1564.743526
     ],
     "download": [
-     32.88970582564197,
-     32.95955572086781
+     19.91536705670323,
+     32.95654039133376
     ]
    },
-   "sample_count": 3,
-   "measured_at": "2026-12-31T09:17:12.970970+00:00",
-   "run_url": "https://github.com/grov-sh/runnersbench/actions/runs/52937635261",
+   "sample_count": 2,
+   "measured_at": "2027-01-01T02:36:13.269929+00:00",
+   "run_url": "https://github.com/grov-sh/runnersbench/actions/runs/53072456726",
    "website": "https://grov.sh/"
   },
   {
@@ -7815,27 +7812,27 @@
   },
   {
    "label": "grov-linux-x64-4vcpu",
-   "run_id": "52937635261",
+   "run_id": "53072456726",
    "benchmark": "zod_test",
-   "error": "nub install --frozen-lockfile exited 1: nub: /home/runner/actions-runner/_work/_temp/zod/cache/nub is not usable for the runtime cache (runtime cache ancestor is writable and non-sticky); trying the next location"
+   "error": "nub run test exited 1:     \u001b[90m 33|\u001b[39m"
   },
   {
    "label": "grov-linux-x64-4vcpu",
-   "run_id": "52937635261",
+   "run_id": "53072456726",
    "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: hexpm/elixir:1.19.4-erlang-27.3.4.6-alpine-3.22.2: failed to resolve source metadata for docker.io/hexpm/elixir:1.19.4-erlang-27.3.4.6-alpine-3.22.2: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://registry-1.docker.io/v2/hexpm/elixir/manifests/sha256:31a23456941cff0f9b2aa5083e42d3371538e6e7032fc49185f6f4e87bcaacdd\": read tcp 172.17.0.2:33534->44.221.245.244:443: read: connection reset by peer"
+   "error": "docker buildx build exited 1: failed to build: failed to solve: alpine:3.22.2: failed to resolve source metadata for docker.io/library/alpine:3.22.2: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://registry-1.docker.io/v2/library/alpine/manifests/sha256:85f2b723e106c34644cd5851d7e81ee87da98ac54672b29947c052a45d31dc2f\": read tcp 172.17.0.2:49280->52.4.135.79:443: read: connection reset by peer"
   },
   {
    "label": "grov-linux-x64-4vcpu",
-   "run_id": "52937635261",
+   "run_id": "53072456726",
    "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: hexpm/elixir:1.19.4-erlang-27.3.4.6-alpine-3.22.2: failed to resolve source metadata for docker.io/hexpm/elixir:1.19.4-erlang-27.3.4.6-alpine-3.22.2: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://registry-1.docker.io/v2/hexpm/elixir/manifests/sha256:31a23456941cff0f9b2aa5083e42d3371538e6e7032fc49185f6f4e87bcaacdd\": read tcp 172.17.0.2:60070->44.223.179.147:443: read: connection reset by peer"
+   "error": "docker buildx build exited 1: failed to build: failed to solve: hexpm/elixir:1.19.4-erlang-27.3.4.6-alpine-3.22.2: failed to resolve source metadata for docker.io/hexpm/elixir:1.19.4-erlang-27.3.4.6-alpine-3.22.2: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://registry-1.docker.io/v2/hexpm/elixir/manifests/sha256:31a23456941cff0f9b2aa5083e42d3371538e6e7032fc49185f6f4e87bcaacdd\": read tcp 172.17.0.2:47652->3.218.170.244:443: read: connection reset by peer"
   },
   {
-   "label": "grov-linux-x64-4vcpu",
-   "run_id": "52937635261",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: hexpm/elixir:1.19.4-erlang-27.3.4.6-alpine-3.22.2: failed to resolve source metadata for docker.io/hexpm/elixir:1.19.4-erlang-27.3.4.6-alpine-3.22.2: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://registry-1.docker.io/v2/hexpm/elixir/manifests/sha256:31a23456941cff0f9b2aa5083e42d3371538e6e7032fc49185f6f4e87bcaacdd\": read tcp 172.17.0.2:37962->34.226.32.242:443: read: connection reset by peer"
+   "label": "grov-macos",
+   "run_id": "53072456726",
+   "benchmark": "cache",
+   "error": "cache-hit='', restored 0 bytes"
   }
  ],
  "compliance": {
