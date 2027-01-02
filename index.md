@@ -1,6 +1,6 @@
 # runnersbench
 
-> Independent, open-source benchmarks of 38 GitHub Actions runner providers (Archil, Avrea, Avrea (16 GB), Avrea (8 GB), Beam, Bitrise, Blacksmith, Buildkite, Celesto, Checklane, CircleCI, Coreload (16 GB), Coreload (8 GB), Coreload Lite, Depot, FlameWill, GitHub, Groundbox, Heaven, Homemade, Instabox, Jog, Jog (Max), Latchkey, Luxor, Monk CI, Namespace, Run Cloud, RunJob, Runloft, RunsOn, StarSling, Tuist, Ubicloud, WarpBuild, WarpBuild (xfast), boat and grov), run side by side on 4 vCPU Linux x64 and arm64 runners and each provider's smallest Apple Silicon Mac. Results are refreshed daily; these were updated on 1 January 2027.
+> Independent, open-source benchmarks of 38 GitHub Actions runner providers (Archil, Avrea, Avrea (16 GB), Avrea (8 GB), Beam, Bitrise, Blacksmith, Buildkite, Celesto, Checklane, CircleCI, Coreload (16 GB), Coreload (8 GB), Coreload Lite, Depot, FlameWill, GitHub, Groundbox, Heaven, Homemade, Instabox, Jog, Jog (Max), Latchkey, Luxor, Monk CI, Namespace, Run Cloud, RunJob, Runloft, RunsOn, StarSling, Tuist, Ubicloud, WarpBuild, WarpBuild (xfast), boat and grov), run side by side on 4 vCPU Linux x64 and arm64 runners and each provider's smallest Apple Silicon Mac. Results are refreshed daily; these were updated on 2 January 2027.
 
 The headline workload is the CI total: a CI job of a Redis build with make -j, PostHog's lint (ruff and oxlint) and type check (ty), and Zod's Vitest suite run back to back, plus a cold and a cached Plausible Docker build as two more jobs. Macs skip the type check, which needs more memory than the smallest Macs have, and Docker. Its cost uses each provider's list price and billing rounding. Synthetic sysbench, fio and download-speed hardware tests are in the data but not used for rankings, because a machine can be tuned for them.
 
@@ -81,7 +81,7 @@ Compare runners on the same `platform` only. Rank by `ci_job` for speed and `ci_
 | [FlameWill](https://flamewill.com/) | flamewill-4vcpu-16gb-ubuntu-2404 | $0.0022 | per minute, rounded up | 326 | $0.0154 | 51.5 | 29.5 | 7.6 | 40.8 | 165 | 28.6 | 30.0 | 7.0 | 4.2 | 4.7 |
 | [Groundbox](https://groundbox.dev/) | groundbox-4vcpu-arm | $0.006 | per second | 338 | $0.0340 | 52.5 | 29.9 | 7.4 | 39.3 | 162 | 47.1 | 50.0 | 20.4 | 7.8 | 4.7 |
 | [GitHub](https://github.com/features/actions) | ubuntu-24.04-arm | $0.008 | per minute, rounded up | 402 | $0.0640* | 62.0 | 36.9 | 9.2 | 44.2 | 197 | 55.9 | 7.0 | 23.7 | 7.5 | 5.5 |
-| [grov](https://grov.sh/) | grov-linux-arm64-4vcpu | $0.0045 | per second | 436 | $0.0328 | 66.6 | 37.0 | 9.1 | 42.7 | 224 | 55.9 | 2,209 | 16.7 | 33.3 | 35.6 |
+| [grov](https://grov.sh/) | grov-linux-arm64-4vcpu | $0.0045 | per second | 428 | $0.0322 | 65.8 | 37.1 | 9.1 | 42.0 | 216 | 54.8 | 12.0 | 16.9 | 32.9 | 35.0 |
 | [Blacksmith](https://www.blacksmith.sh/) | blacksmith-4vcpu-ubuntu-2404-arm | $0.005 | per minute, rounded up | 563 | $0.0550 | 93.2 | 56.3 | 11.7 | 54.5 | 300 | 49.5 | 11.0 | 15.8 | 4.7 | 4.2 |
 | [Ubicloud](https://www.ubicloud.com/) | ubicloud-standard-4-arm | $0.0025 | per minute, rounded up | 713 | $0.0325 | 102 | 62.9 | 14.7 | 67.1 | 349 | 74.8 | 23.0 | 27.3 | 11.5 | 10.7 |
 
@@ -149,7 +149,7 @@ On Linux x64, CircleCI (2 s), Depot (3 s) and GitHub (4 s) started jobs soonest.
 
 ### How often are the results updated?
 
-The benchmark runs daily on GitHub Actions and the code is open source. These results were updated on 1 January 2027, covering 38 providers.
+The benchmark runs daily on GitHub Actions and the code is open source. These results were updated on 2 January 2027, covering 38 providers.
 
 ## Links
 
